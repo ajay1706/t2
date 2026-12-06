@@ -1,0 +1,2 @@
+https://cartridge.gg [308] [https://www.cartridge.gg/] [15] [Vercel] [216.150.1.1] [218.240108ms] [HSTS,Vercel]
+https://arcade.cartridge.gg [308] [https://play.cartridge.gg/] [15] [Vercel] [66.33.60.194] [270.652232ms] [HSTS,Vercel]
