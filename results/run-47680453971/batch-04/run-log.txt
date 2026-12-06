@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 17:52:50 UTC 2026
+[+] Run ID: 47680453971
+[+] Batch name: batch-04
+[+] Batch targets:
+bitcoincore.org
+bitcoinkeeper.app
+bitcoinknots.org
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 17:55:52 UTC 2026
+[+] HTTPX input count: 35
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 17:56:13 UTC 2026
+[+] httpx line count: 14
+[+] Batch completed: Sun Dec  6 17:56:14 UTC 2026

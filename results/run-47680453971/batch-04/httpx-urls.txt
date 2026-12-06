@@ -1,0 +1,14 @@
+http://autodiscover.bitcoinkeeper.app
+http://doxygen.bitcoincore.org
+http://help.bitcoinkeeper.app
+https://bitcoincore.org
+https://bitcoinkeeper.app
+https://bitcoinknots.org
+https://channel.bitcoinkeeper.app
+https://connect.bitcoinkeeper.app
+https://relay.bitcoinkeeper.app
+https://sign.bitcoinkeeper.app
+https://test.bitcoinknots.org
+https://www.bitcoincore.org
+https://www.bitcoinkeeper.app
+https://www.bitcoinknots.org

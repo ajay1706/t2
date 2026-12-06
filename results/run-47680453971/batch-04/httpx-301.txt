@@ -1,0 +1,2 @@
+http://autodiscover.bitcoinkeeper.app [301] [https://autodiscover.bitcoinkeeper.app/] [0] [Microsoft-HTTPAPI/2.0] [52.96.166.136] [1.628321ms] [Microsoft HTTPAPI:2.0]
+https://www.bitcoincore.org [301] [https://bitcoincore.org/] [162] [301 Moved Permanently] [nginx] [208.68.7.208] [113.393719ms] [HSTS,Nginx]
