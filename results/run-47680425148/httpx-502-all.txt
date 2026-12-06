@@ -1,0 +1,3 @@
+https://airdrop-service.vly.money [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [35.86.110.29] [121.386679ms] [Nginx:1.18.0,Ubuntu]
+https://farming.xbull.app [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [143.198.31.111] [216.129782ms] [Nginx:1.18.0,Ubuntu]
+https://gcsr.xbull.app [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [143.198.31.111] [211.433294ms] [Nginx:1.18.0,Ubuntu]
