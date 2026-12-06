@@ -1,0 +1,12 @@
+[+] Batch started: Sun Dec  6 18:18:58 UTC 2026
+[+] Run ID: 47680412005
+[+] Batch name: batch-13
+[+] Batch targets:
+verus.io
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 18:19:33 UTC 2026
+[+] HTTPX input count: 44
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 18:19:54 UTC 2026
+[+] httpx line count: 17
+[+] Batch completed: Sun Dec  6 18:19:54 UTC 2026
