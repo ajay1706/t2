@@ -1,0 +1,4 @@
+https://beta.frostsnap.com [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [124.217.248.219] [691.504292ms] [Nginx:1.18.0,Ubuntu]
+https://exp.frostsnap.com [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [124.217.248.219] [717.979631ms] [Nginx:1.18.0,Ubuntu]
+https://feedback.frostsnap.com [502] [] [568] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [124.217.248.219] [783.591835ms] [Nginx:1.18.0,Ubuntu]
+https://lnbits.frostsnap.com [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [124.217.248.219] [688.938011ms] [Nginx:1.18.0,Ubuntu]

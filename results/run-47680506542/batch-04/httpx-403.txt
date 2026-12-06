@@ -1,0 +1,2 @@
+https://firmware.foundation.xyz [403] [] [555] [403 Forbidden] [] [34.31.74.8] [133.829508ms] [HSTS]
+https://bc-staging.getarculus.com [403] [] [17] [cloudflare] [192.200.160.19] [515.406714ms] [Cloudflare,HTTP/3]

@@ -1,0 +1,7 @@
+https://developers.getarculus.com [301] [https://developer.getarculus.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.12.169] [cloudflare] [75.315792ms] [Cloudflare,HTTP/3]
+https://getarculus.com [301] [https://www.getarculus.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.74.12] [cloudflare] [74.987015ms] [Cloudflare,HTTP/3]
+https://learn.getarculus.com [301] [https://getarculus.com] [81178] [cloudflare] [104.18.17.34] [cloudflare] [132.485332ms] [Cloudflare]
+https://support.getarculus.com [301] [https://support.arculus.co] [167] [301 Moved Permanently] [cloudflare] [104.26.13.169] [cloudflare] [37.882688ms] [Cloudflare,HTTP/3]
+https://upgrade.getarculus.com [301] [https://support.arculus.co/hc/en-us/requests/new?_gl=1*1shnagh*_ga*MTI0NTA1MDIwNi4xNzEyODYyMDQ1*_ga_6TD53TXTLF*MTcyMjI4MDYyOS43OS4xLjE3MjIyODA2MzAuNTkuMC4yMTEzODg4OTIw*_fplc*bnZLOVIlMkZKMmhlNFJmOEZSN2EwajVkNjQlMkJMZGo1MWhZUWF5S0xGUE9kWGtIWWozekdkT0xUS1lGN1VEQUl3ZzdVOUFiZjklMkZva1QwWUJ3c1RXd1h5UXlEcEpZVTBtRVJNSDRjMTZDcjZUbXVQZFZGMFNRUVdBSUMzUlBTY1ZnJTNEJTNE] [167] [301 Moved Permanently] [cloudflare] [172.67.74.12] [cloudflare] [43.304374ms] [Cloudflare,HTTP/3]
+https://www.foundation.xyz [301] [https://foundation.xyz/] [0] [cloudflare] [23.227.38.74] [135.784909ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://www.frostsnap.com [301] [https://frostsnap.com/] [162] [301 Moved Permanently] [GitHub.com] [185.199.108.153] [202.135329ms] [Fastly,GitHub Pages,Varnish]
