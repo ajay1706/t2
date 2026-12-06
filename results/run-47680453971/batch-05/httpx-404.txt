@@ -1,0 +1,3 @@
+https://wake.staging.bitkit.to [404] [] [0] [Caddy] [34.141.78.93] [452.565583ms] [Caddy,HSTS,HTTP/3]
+https://wake.bitkit.to [404] [] [0] [Caddy] [34.65.119.47] [453.591195ms] [Caddy,HSTS,HTTP/3]
+https://static.bither.net [404] [] [27150] [Not Found] [cloudflare] [104.21.7.100] [cloudflare] [776.834059ms] [Cloudflare]
