@@ -1,0 +1,2 @@
+https://faucet.decred.org [502] [] [150] [502 Bad Gateway] [nginx] [45.76.228.246] [88.000521ms] [Nginx]
+https://teststakepool.decred.org [502] [] [552] [502 Bad Gateway] [nginx] [45.76.228.246] [75.592661ms] [Nginx]
