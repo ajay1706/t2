@@ -1,0 +1,2 @@
+https://chaos.regtest.macadamia.cash [401] [] [0] [Caddy] [178.104.32.64] [612.957783ms] [Basic,Caddy,HTTP/3]
+https://ipfs.paytaca.com [401] [] [81] [cloudflare] [172.64.155.162] [cloudflare] [373.717419ms] [Cloudflare]
