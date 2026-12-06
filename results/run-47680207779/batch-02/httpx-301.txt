@@ -1,0 +1,4 @@
+https://app.ibex.market [301] [https://testnet.ibex.market/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [34.172.42.236] [327.414908ms] [Nginx:1.24.0,Ubuntu]
+https://explorer.zero.layerzero.network [301] [https://explorer.evm.zero.layerzero.network/] [167] [301 Moved Permanently] [cloudflare] [104.18.25.218] [cloudflare] [149.866334ms] [Cloudflare]
+https://mainnet-validator.ibex.market [301] [https://wallet.mainnet-validator.ibex.market/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [34.31.229.194] [161.265125ms] [Nginx:1.24.0,Ubuntu]
+http://ws.ibex.market [301] [https://ws.ibex.market/] [178] [301 Moved Permanently] [nginx/1.24.0 (Ubuntu)] [34.172.42.236] [51.510545ms] [Nginx:1.24.0,Ubuntu]

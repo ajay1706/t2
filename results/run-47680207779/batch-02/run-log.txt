@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 17:38:51 UTC 2026
+[+] Run ID: 47680207779
+[+] Batch name: batch-02
+[+] Batch targets:
+ibex.market
+layerzero.network
+lumina.exchange
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 17:40:23 UTC 2026
+[+] HTTPX input count: 170
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 17:40:45 UTC 2026
+[+] httpx line count: 97
+[+] Batch completed: Sun Dec  6 17:40:45 UTC 2026
