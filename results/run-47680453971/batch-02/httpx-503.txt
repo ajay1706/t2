@@ -1,0 +1,2 @@
+https://eth-bridge.beam.mw [200] [] [503] [Eth BEAM Bridge] [] [199.36.158.100] [61.537916ms] [Firebase,HSTS,HTTP/3]
+https://web-wallet-masternet.beam.mw [503] [] [564] [503 Service Temporarily Unavailable] [cloudflare] [172.66.40.63] [cloudflare] [64.263394ms] [Cloudflare,HTTP/3]
