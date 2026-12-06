@@ -1,0 +1,4 @@
+https://dex.capybara.exchange [307] [https://capybara.exchange/] [15] [Vercel] [216.150.1.193] [473.603264ms] [HSTS,Vercel]
+https://docs.capybara.exchange [307] [https://docs.capybara.exchange/english/] [15] [cloudflare] [104.18.40.47] [cloudflare] [539.255479ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://www.capybara.exchange [307] [https://capybara.exchange/] [15] [Vercel] [76.76.21.123] [593.992801ms] [HSTS,Vercel]
+https://capybara.exchange [307] [/en] [15] [Vercel] [76.76.21.21] [1.115364817s] [HSTS,Vercel]
