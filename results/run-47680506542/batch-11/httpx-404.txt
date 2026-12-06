@@ -1,0 +1,2 @@
+https://pull.unruggable.io [404] [] [107] [Vercel] [76.76.21.93] [254.068491ms] [HSTS,Vercel]
+https://alpha.unruggable.io [404] [] [107] [Vercel] [66.33.60.130] [324.71836ms] [HSTS,Vercel]
