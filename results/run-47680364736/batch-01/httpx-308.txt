@@ -1,0 +1,2 @@
+https://card.ready.co [308] [https://www.ready.co/card] [25] [] [3.163.24.4] [cloudfront] [363.10244ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ready.co [308] [https://www.ready.co/] [57] [Framer/44d49c4] [31.43.161.6] [56.70223ms] [Framer Sites,HSTS,HTTP/3,React]
