@@ -1,0 +1,2 @@
+http://newsletter.ngrave.io [308] [https://newsletter.ngrave.io/] [0] [Caddy] [165.245.222.70] [253.640017ms] [Caddy]
+https://www.novasama.io [308] [https://novasama.io/] [56] [Framer/44d49c4] [31.43.161.6] [3.253975153s] [Framer Sites,HSTS,HTTP/3,React]
