@@ -1,0 +1,4 @@
+https://download.chia.net [302] [https://downloads.chia.net/] [143] [302 Found] [cloudflare] [104.18.23.108] [cloudflare] [1.09171141s] [Cloudflare,HSTS]
+https://matomo.chia.net [302] [index.php?module=LoginSaml&action=singleSignOn&target=https%3A%2F%2Fmatomo.chia.net%2F] [0] [envoy] [207.228.216.193] [2.326075048s] [Envoy,PHP:8.4.27]
+https://staging.docs.chia.net [302] [https://github.com/pages/auth?nonce=8adebbb3-c528-4624-ad56-2f8adb588abb&page_id=25053391&path=Lw] [138] [302 Found] [GitHub.com] [185.199.110.153] [1.085205148s] [Fastly,GitHub Pages,Varnish]
+https://xchpay.chia.net [302] [https://xchpay.chia.net/login?ReturnUrl=%2F] [0] [cloudflare] [104.18.23.108] [cloudflare] [1.140837634s] [Cloudflare,Envoy,HSTS]
