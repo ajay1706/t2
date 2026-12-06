@@ -1,0 +1,2 @@
+https://claim.jup.ag [302] [https://jup.ag/] [143] [302 Found] [cloudflare] [104.18.43.59] [cloudflare] [52.590321ms] [Cloudflare,HTTP/3]
+https://lfg.jup.ag [302] [https://jup.ag/] [143] [302 Found] [cloudflare] [104.18.43.59] [cloudflare] [44.339578ms] [Cloudflare,HTTP/3]
