@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 17:43:59 UTC 2026
+[+] Run ID: 47680355776
+[+] Batch name: batch-00
+[+] Batch targets:
+cropty.io
+crypto.com
+cwallet.com
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 17:45:31 UTC 2026
+[+] HTTPX input count: 963
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 17:46:43 UTC 2026
+[+] httpx line count: 346
+[+] Batch completed: Sun Dec  6 17:46:43 UTC 2026
