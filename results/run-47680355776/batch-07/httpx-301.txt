@@ -1,0 +1,3 @@
+http://autodiscover.internetmoney.io [301] [https://autodiscover.internetmoney.io/] [0] [Microsoft-HTTPAPI/2.0] [40.99.232.216] [2.074779ms] [Microsoft HTTPAPI:2.0]
+https://blog.hot-labs.org [301] [https://blog.hot-labs.org/] [889] [301 Moved Permanently] [cloudflare] [104.26.7.190] [cloudflare] [232.020095ms] [Cloudflare,Cloudflare Browser Insights]
+https://perps.app.infinex.xyz [301] [https://pro.app.infinex.xyz/] [15] [Vercel] [216.230.84.65] [81.069887ms] [HSTS,Vercel]
