@@ -1,0 +1,7 @@
+http://www.zilpay.io
+https://api.zilpay.io
+https://ssn.zilpay.io
+https://stake.zilpay.io
+https://www.zerpswap.com
+https://zerpswap.com
+https://zilpay.io

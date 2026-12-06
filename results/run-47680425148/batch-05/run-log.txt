@@ -1,0 +1,13 @@
+[+] Batch started: Sun Dec  6 18:06:33 UTC 2026
+[+] Run ID: 47680425148
+[+] Batch name: batch-05
+[+] Batch targets:
+zerpswap.com
+zilpay.io
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 18:07:47 UTC 2026
+[+] HTTPX input count: 17
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 18:07:52 UTC 2026
+[+] httpx line count: 7
+[+] Batch completed: Sun Dec  6 18:07:52 UTC 2026

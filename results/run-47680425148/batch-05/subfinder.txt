@@ -1,0 +1,15 @@
+api.zilpay.io
+apibc.zilpay.io
+btc-testnet.zilpay.io
+ssn.zilpay.io
+stake.zilpay.io
+stg-ws.zilpay.io
+stg.zilpay.io
+ws.zilpay.io
+www.api.zilpay.io
+www.ssn.zilpay.io
+www.stg-ws.zilpay.io
+www.stg.zilpay.io
+www.ws.zilpay.io
+www.zerpswap.com
+www.zilpay.io
