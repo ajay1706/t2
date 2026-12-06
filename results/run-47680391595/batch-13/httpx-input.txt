@@ -1,0 +1,13 @@
+api.joy.id
+app.joy.id
+apps.joy.id
+co.joy.id
+docs.joy.id
+ids.co.joy.id
+joy.id
+moemoe.joy.id
+rpc.joy.id
+www.api.joy.id
+www.app.joy.id
+www.docs.joy.id
+www.joy.id

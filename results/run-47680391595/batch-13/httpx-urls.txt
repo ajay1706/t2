@@ -1,0 +1,6 @@
+https://api.joy.id
+https://app.joy.id
+https://docs.joy.id
+https://joy.id
+https://rpc.joy.id
+https://www.joy.id
