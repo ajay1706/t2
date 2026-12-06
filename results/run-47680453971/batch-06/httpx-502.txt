@@ -1,0 +1,2 @@
+https://link.staging.bitpay.com [502] [] [16] [cloudflare] [104.18.79.118] [cloudflare] [296.35232ms] [Cloudflare,HTTP/3]
+https://staging.bitpay.com [502] [] [16] [cloudflare] [104.18.79.118] [cloudflare] [285.770415ms] [Cloudflare,HTTP/3]

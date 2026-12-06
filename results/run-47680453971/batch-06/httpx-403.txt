@@ -1,0 +1,3 @@
+http://e.bitpay.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [18.238.109.106] [cloudfront] [3.307464ms] [Amazon CloudFront,Amazon Web Services]
+http://notify.bitpay.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [18.238.109.49] [cloudfront] [3.286819ms] [Amazon CloudFront,Amazon Web Services]
+https://zendesk4.bitpay.com [403] [] [17] [cloudflare] [216.198.53.2] [103.819336ms] [Cloudflare]
