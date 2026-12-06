@@ -1,0 +1,4 @@
+https://announcement.alphax.com [302] [https://announcement.alphax.com/hc] [0] [cloudflare] [216.198.53.6] [454.424261ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://email.deriw.com [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [awselb/2.0] [15.197.155.180] [302.831719ms] [Amazon ELB,Amazon Web Services]
+https://support.alphax.com [302] [https://support.alphax.com/hc] [0] [cloudflare] [216.198.54.6] [3.324189189s] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://www.alphax.com [302] [https://www.alphax.com/en] [0] [cloudflare] [104.18.28.75] [cloudflare] [4.085333683s] [Cloudflare,Cloudflare Bot Management]

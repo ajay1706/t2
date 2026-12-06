@@ -1,0 +1,5 @@
+https://alphax.com [301] [https://www.alphax.com/] [528] [301 Moved Permanently] [cloudflare] [104.18.29.75] [cloudflare] [112.225522ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights]
+https://deriw.com [301] [https://www.deriw.com/] [169] [301 Moved Permanently] [nginx/1.30.7] [43.174.225.5] [1.56650082s] [HSTS,Nginx:1.30.7]
+http://gateway.testnet.ekiden.fi [301] [https://gateway.testnet.ekiden.fi/] [0] [cloudflare] [172.67.150.120] [cloudflare] [4.256028257s] [Cloudflare,HTTP/3]
+http://share.testnet.ekiden.fi [301] [https://share.testnet.ekiden.fi/] [0] [cloudflare] [172.67.150.120] [cloudflare] [232.248345ms] [Cloudflare,HTTP/2]
+http://wallet.validator.cnt.ekiden.fi [301] [https://wallet.validator.cnt.ekiden.fi/] [0] [cloudflare] [172.67.150.120] [cloudflare] [3.262179799s] [Cloudflare,HTTP/3]
