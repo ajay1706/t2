@@ -1,0 +1,6 @@
+https://data.trezor.io [404] [] [365] [404 Not Found] [AmazonS3] [13.226.209.76] [cloudfront] [289.999073ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS]
+https://cdn.trezor.io [404] [] [146] [404 Not Found] [cloudflare] [172.66.134.245] [cloudflare] [388.196558ms] [Cloudflare,HSTS]
+https://img.mailing.trezor.io [404] [] [9] [cloudflare] [104.17.158.243] [cloudflare] [153.833244ms] [Cloudflare]
+https://promo.tangem.com [404] [] [8471] [Page not found — Tangem] [cloudflare] [104.18.6.130] [cloudflare] [69.714107ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,Google Tag Manager]
+https://r.mailing.trezor.io [404] [] [9] [envoy] [172.246.243.65] [311.555026ms] [Envoy]
+https://static.trezor.io [404] [] [27150] [Not Found] [cloudflare] [172.66.134.245] [cloudflare] [206.661095ms] [Cloudflare,HSTS]
