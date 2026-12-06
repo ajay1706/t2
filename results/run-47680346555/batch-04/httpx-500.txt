@@ -1,0 +1,2 @@
+https://star-origin.brave.com [500] [] [15] [cloudflare] [104.18.12.196] [cloudflare] [1.176672092s] [Cloudflare]
+https://star.wdp.brave.com [500] [] [15] [awselb/2.0] [172.65.29.85] [cloudflare] [2.203893909s] [Amazon ELB,Amazon Web Services]
