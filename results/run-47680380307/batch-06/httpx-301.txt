@@ -1,0 +1,5 @@
+http://autodiscover.bron.org [301] [https://autodiscover.bron.org/] [0] [Microsoft-HTTPAPI/2.0] [52.96.189.56] [2.259172ms] [Microsoft HTTPAPI:2.0]
+https://dev.bron.org [301] [https://developer.bron.org/] [17] [cloudflare] [172.67.68.83] [cloudflare] [390.529955ms] [Cloudflare]
+https://go.bron.org [301] [https://bron.org] [51] [nginx] [67.199.248.12] [72.64526ms] [HSTS,HTTP/3,Nginx]
+https://intentscan.bron.org [301] [https://intents.bron.org/] [162] [301 Moved Permanently] [cloudflare] [172.67.68.83] [cloudflare] [506.093551ms] [Cloudflare,HSTS]
+https://www.bron.org [301] [https://bron.org/] [17] [cloudflare] [104.26.7.7] [cloudflare] [494.499071ms] [Cloudflare]
