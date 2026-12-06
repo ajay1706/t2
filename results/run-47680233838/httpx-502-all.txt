@@ -1,0 +1,7 @@
+https://clawopen.apex.exchange [502] [] [122] [502 Bad Gateway] [awselb/2.0] [3.169.173.60] [cloudfront] [370.520479ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services]
+https://midas.omni.apex.exchange [502] [] [507] [ERROR: The request could not be satisfied] [CloudFront] [3.163.24.100] [cloudfront] [423.936551ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://omni-ws-server.omni.testnet.variational.io [502] [] [16] [cloudflare] [104.18.23.115] [cloudflare] [205.06253ms] [Cloudflare,HTTP/3]
+https://omni-ws-server.omni.variational.io [502] [] [16] [cloudflare] [104.18.22.115] [cloudflare] [227.121725ms] [Cloudflare,HTTP/3]
+https://omni-ws-server.prod.ap-northeast-1.variational.io [502] [] [16] [cloudflare] [104.18.23.115] [cloudflare] [186.743976ms] [Cloudflare,HTTP/3]
+https://omni-ws-server.testnet.ap-northeast-1.variational.io [502] [] [16] [cloudflare] [104.18.22.115] [cloudflare] [217.431451ms] [Cloudflare,HTTP/3]
+https://rpc.synfutures.com [502] [] [507] [ERROR: The request could not be satisfied] [CloudFront] [18.161.6.112] [cloudfront] [426.560435ms] [Amazon CloudFront,Amazon Web Services]

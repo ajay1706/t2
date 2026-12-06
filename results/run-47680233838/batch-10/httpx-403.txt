@@ -1,0 +1,2 @@
+https://direct.rise.trade [403] [] [555] [403 Forbidden] [nginx/1.31.9] [52.68.99.9] [376.246066ms] [Nginx:1.31.9]
+https://ws.testnet.rise.trade [403] [] [4906] [Attention Required! | Cloudflare] [cloudflare] [172.66.150.123] [cloudflare] [74.650651ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
