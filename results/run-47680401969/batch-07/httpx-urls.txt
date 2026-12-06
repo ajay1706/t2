@@ -1,0 +1,15 @@
+https://beta.mycloudwallet.com
+https://bridge.mycloudwallet.com
+https://grpc-web.myhbarwallet.com
+https://grpc-web.previewnet.myhbarwallet.com
+https://grpc-web.testnet.myhbarwallet.com
+https://idm-api.mycloudwallet.com
+https://legacy.mycloudwallet.com
+https://login-api.mycloudwallet.com
+https://mycloudwallet.com
+https://myhbarwallet.com
+https://mysafehavenwallet.com
+https://v1.myhbarwallet.com
+https://www.mycloudwallet.com
+https://www.myhbarwallet.com
+https://www.mysafehavenwallet.com
