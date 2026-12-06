@@ -1,0 +1,1 @@
+https://proxy-flags.bit2me.com [404] [] [500] [Error] [cloudflare] [104.18.15.58] [cloudflare] [2.206917756s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,Google Cloud,Google Cloud CDN,HSTS]
