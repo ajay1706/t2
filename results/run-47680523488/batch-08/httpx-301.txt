@@ -1,0 +1,8 @@
+https://apidoc.tatum.io [301] [https://docs.tatum.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [88.015353ms] [Cloudflare,HTTP/3]
+https://blog.privy.io [301] [https://www.privy.io/blog] [167] [301 Moved Permanently] [cloudflare] [104.18.21.237] [cloudflare] [46.347025ms] [Cloudflare]
+https://blog.tatum.io [301] [https://tatum.io/blog/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [42.957908ms] [Cloudflare,HTTP/3]
+https://docs-v3.tatum.io [301] [https://docs.tatum.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [63.411089ms] [Cloudflare,HTTP/3]
+https://faucets.tatum.io [301] [https://tatum.io/faucets] [167] [301 Moved Permanently] [cloudflare] [104.26.8.97] [cloudflare] [58.544633ms] [Cloudflare,HTTP/3]
+https://www-test.tatum.io [301] [https://tatum.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [1.128072816s] [Cloudflare,HTTP/3]
+https://www.safeheron.com [301] [https://safeheron.com/] [162] [301 Moved Permanently] [nginx] [192.0.78.146] [212.91198ms] [HSTS,Nginx]
+https://www.tatum.io [301] [https://tatum.io/] [167] [301 Moved Permanently] [cloudflare] [172.67.70.215] [cloudflare] [53.040878ms] [Cloudflare,HTTP/3]

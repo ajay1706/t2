@@ -1,0 +1,152 @@
+# HTTPX Status Report
+
+Generated at: Sun Dec  6 18:23:45 UTC 2026
+
+HTTPX lines: 254
+Live URLs: 254
+
+## 200
+https://api.ap-southeast-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [138.242173ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://api.us-west-2.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [169.147754ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://api.us-east-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [172.632115ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://3f5d63.recovery.privy.io [200] [] [16516] [Recovery · Privy] [cloudflare] [104.18.25.69] [cloudflare] [177.429289ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://agents.privy.io [200] [] [15856] [Privy Agentic Sandbox | Give your agent a wallet] [cloudflare] [104.18.20.237] [cloudflare] [205.962703ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://api.eu-central-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [275.378101ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://affiliates.tatum.io [200] [] [30057] [Tatum Affiliate Program] [Vercel] [216.150.1.193] [279.702235ms] [C3.js,HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://ai.tatum.io [200] [] [206210] [Blockchain Infrastructure for AI Agents - AI.tatum.io] [cloudflare] [104.26.8.97] [cloudflare] [286.169162ms] [Cloudflare,Google Cloud,Google Cloud CDN,HTTP/3]
+https://api.us-west-2.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [307.746062ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://apps.tatum.io [200] [] [55053] [Tatum Mini Apps - Crypto Tools You Need Every Day] [cloudflare] [198.202.211.1] [188.287019ms] [Cloudflare,Google Font API,Google Hosted Libraries,Google Tag Manager,HSTS,HTTP/3,jQuery:3.5.1]
+https://api.eu-central-1.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [398.440074ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://assets.tatum.io [200] [] [1821] [Sandbox - CodeSandbox] [cloudflare] [104.26.9.97] [cloudflare] [89.900328ms] [Cloudflare,Google Cloud,Google Cloud CDN,Google Cloud Storage,HTTP/3]
+https://auth.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [123.223054ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://api.ap-southeast-1.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [699.351357ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://auth.us-west-2.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [138.486631ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://auth.us-east-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [148.478588ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://auth.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [154.941208ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://auth.eu-central-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [167.600026ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://auth.ap-southeast-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [271.670345ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://auth.us-west-2.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [277.03964ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://auth.ap-southeast-1.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [648.043802ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://biconomy-example.privy.io [200] [] [146461] [Login · Privy] [cloudflare] [104.18.20.237] [cloudflare] [248.526818ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://blockchains.tatum.io [200] [] [298438] [cloudflare] [104.26.8.97] [cloudflare] [191.218588ms] [Cloudflare,Google Cloud,Google Cloud CDN,HTTP/3]
+https://book.tatum.io [200] [] [1706] [Tatum] [ZGS] [185.230.212.184] [402.647011ms] [HSTS,Java]
+https://clv09h1nw046pgc5vblgkjodo.recovery.privy.io [200] [] [8840] [Recovery · Privy] [cloudflare] [104.18.25.69] [cloudflare] [184.282376ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://console.safeheron.com [200] [] [1500] [Console - Safeheron] [Tengine] [163.181.246.222] [5.782504017s] [Alibaba Cloud Object Storage Service,GeeTest,HSTS,Tengine]
+https://dashboard.ap-southeast-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [154.484693ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://dashboard.staging.privy.io [200] [] [13393] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [182.992171ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://create-next-app.privy.io [200] [] [13543] [Privy Next demo] [cloudflare] [104.18.21.237] [cloudflare] [3.159964811s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://dashboard.us-east-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [173.18221ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://dashboard-b.staging.privy.io [200] [] [10464] [Admin · Privy Dashboard] [cloudflare] [104.18.21.237] [cloudflare] [1.26356257s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://dashboard.eu-central-1.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [1.146628529s] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://dashboard.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.21.237] [cloudflare] [1.138175038s] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://create-react-app.privy.io [200] [] [2005] [Privy React Demo] [cloudflare] [104.18.21.237] [cloudflare] [4.172888681s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://dashboard.tatum.io [200] [] [6918] [Dashboard | Tatum.io] [cloudflare] [104.26.8.97] [cloudflare] [1.22959274s] [Cloudflare,Google Cloud,Google Cloud CDN,Google Cloud Storage,HSTS,HTTP/3]
+https://demo.recovery.privy.io [200] [] [16516] [Recovery · Privy] [cloudflare] [104.18.24.69] [cloudflare] [180.579683ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://dashboard.us-west-2.privy.io [200] [] [13577] [Dashboard · Privy] [cloudflare] [104.18.20.237] [cloudflare] [1.177484075s] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel,hCaptcha]
+https://demo.privy.io [200] [] [10757] [Demo | Privy] [cloudflare] [104.18.21.237] [cloudflare] [229.626193ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel]
+https://devconnect25.privy.io [200] [] [1879] [Sándwich de Stablecoin] [cloudflare] [104.18.20.237] [cloudflare] [79.768846ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://docs.privy.io [200] [] [394596] [Welcome - Privy Docs] [cloudflare] [104.18.20.237] [cloudflare] [152.423205ms] [Cloudflare,Cloudflare Bot Management,Google Tag Manager,HSTS,Vercel]
+https://ecosystem.tatum.io [200] [] [107587] [Tatum Ecosystem - Find Best-in-Class Blockchain Solutions Fast] [cloudflare] [104.26.8.97] [cloudflare] [95.508434ms] [Cloudflare,HSTS,HTTP/3]
+https://fiat-onramp-demo.privy.io [200] [] [146434] [Login · Privy] [cloudflare] [104.18.21.237] [cloudflare] [110.776843ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://developer.safeheron.com [200] [] [19244] [Introduction | Safeheron Developer Documentation] [Tengine] [163.181.246.189] [1.98518804s] [Alibaba Cloud Object Storage Service,Docusaurus:2.1.0,HSTS,React,Tengine,Webpack]
+https://docs.safeheron.com [200] [] [211] [安全鹭 API 文档] [Tengine] [163.181.60.222] [2.487907897s] [Alibaba Cloud Object Storage Service,HSTS,Tengine]
+https://init.privy.io [200] [] [13543] [Privy Next demo] [cloudflare] [104.18.21.237] [cloudflare] [2.137812924s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://home.privy.io [200] [] [93920] [Privy Home] [cloudflare] [104.18.20.237] [cloudflare] [4.194425885s] [Cloudflare,Cloudflare Bot Management,HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://mail.recovery.privy.io [200] [] [16516] [Recovery · Privy] [cloudflare] [104.18.24.69] [cloudflare] [148.672495ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+https://permissionless-example.privy.io [200] [] [146622] [Login · Privy] [cloudflare] [104.18.20.237] [cloudflare] [119.063209ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://pwa.privy.io [200] [] [4557] [Privy PWA Template] [cloudflare] [104.18.21.237] [cloudflare] [111.384262ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://safeheron.com [200] [] [232428] [Institutional MPC Self-Custody & Wallet Infrastructure | Safeheron] [nginx] [192.0.78.192] [309.14381ms] [Google Tag Manager,HSTS,Linkedin Ads,MySQL,Nginx,PHP,Swiper,WordPress,WordPress.com,Yoast SEO Premium:24.7,Yoast SEO:27.2,jQuery,jQuery Migrate]
+https://mpcsnap.safeheron.com [200] [] [601] [Safeheron Snap] [Tengine] [163.181.246.189] [2.228163391s] [Alibaba Cloud Object Storage Service,HSTS,Tengine]
+https://smart-wallets-starter.privy.io [200] [] [145875] [Login · Privy] [Vercel] [64.239.123.65] [2.189441524s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://status.tatum.io [200] [] [161998] [Tatum status] [] [167.235.220.62] [1.488899496s] [Google Ads,Google Ads Conversion Tracking,Google Analytics,HSTS,Stimulus]
+https://status.privy.io [200] [] [246936] [Privy Status] [Vercel] [66.33.60.66] [4.11445802s] [HSTS,Vercel]
+https://tatum.io [200] [] [236864] [Tatum — blockchain API & RPC infrastructure] [cloudflare] [104.26.9.97] [cloudflare] [2.076305832s] [AWIN,Amplitude,Cloudflare,HSTS,HTTP/3]
+https://trust.privy.io [200] [] [7901] [Privy Trust Center] [cloudflare] [104.18.20.237] [cloudflare] [452.165879ms] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,HSTS,Merge]
+https://whitelabel.privy.io [200] [] [7660] [Privy whitelabel starter repo] [cloudflare] [104.18.21.237] [cloudflare] [107.553845ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://www.privy.io [200] [] [664439] [Privy – Digital asset infrastructure for global financial products] [cloudflare] [104.18.21.237] [cloudflare] [2.10292089s] [Cloudflare,Cloudflare Bot Management,Framer Sites,Google Tag Manager,HSTS,React,TrustArc]
+https://www.recovery.privy.io [200] [] [16516] [Recovery · Privy] [cloudflare] [104.18.24.69] [cloudflare] [3.164811542s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel,hCaptcha]
+
+## 301
+https://apidoc.tatum.io [301] [https://docs.tatum.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [88.015353ms] [Cloudflare,HTTP/3]
+https://blog.privy.io [301] [https://www.privy.io/blog] [167] [301 Moved Permanently] [cloudflare] [104.18.21.237] [cloudflare] [46.347025ms] [Cloudflare]
+https://blog.tatum.io [301] [https://tatum.io/blog/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [42.957908ms] [Cloudflare,HTTP/3]
+https://docs-v3.tatum.io [301] [https://docs.tatum.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [63.411089ms] [Cloudflare,HTTP/3]
+https://faucets.tatum.io [301] [https://tatum.io/faucets] [167] [301 Moved Permanently] [cloudflare] [104.26.8.97] [cloudflare] [58.544633ms] [Cloudflare,HTTP/3]
+https://www-test.tatum.io [301] [https://tatum.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.9.97] [cloudflare] [1.128072816s] [Cloudflare,HTTP/3]
+https://www.safeheron.com [301] [https://safeheron.com/] [162] [301 Moved Permanently] [nginx] [192.0.78.146] [212.91198ms] [HSTS,Nginx]
+https://www.tatum.io [301] [https://tatum.io/] [167] [301 Moved Permanently] [cloudflare] [172.67.70.215] [cloudflare] [53.040878ms] [Cloudflare,HTTP/3]
+
+## 302
+https://bwcfd.staging.privy.io [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fbwcfd.staging.privy.io%2F&nonce=7165d68289ace3aca3f8f684ee4795e46eef0431a04b3f3b1b29c8314da073ec] [263] [Vercel] [64.239.123.129] [76.985254ms] [HSTS,Vercel]
+https://bwcf.staging.privy.io [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fbwcf.staging.privy.io%2F&nonce=b67c35402bdebf9d4326e2c10147bdb1d44a20ada37f9f0f57706d69a0f30d51] [263] [cloudflare] [104.18.20.237] [cloudflare] [108.744249ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://bw.staging.privy.io [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fbw.staging.privy.io%2F&nonce=82c608e9979ce340544b51d5c7eddaaaf29d239bdac8f9640e892bcfa2235370] [263] [cloudflare] [104.18.20.237] [cloudflare] [161.394163ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+http://co.tatum.io [302] [https://co.tatum.io/] [43] [nginx] [67.199.248.13] [2.186692669s] [HSTS,Nginx]
+https://dashboard.us-west-2.staging.privy.io [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdashboard.us-west-2.staging.privy.io%2F&nonce=d3840c31f7f207683de99fddd1fdc06e477ab348577449072669b421b539ab8b] [263] [cloudflare] [104.18.20.237] [cloudflare] [1.116739645s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://docs.tatum.io [302] [/docs] [27] [cloudflare] [104.16.242.118] [cloudflare] [225.280028ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,Render]
+https://dashboard.ap-southeast-1.staging.privy.io [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdashboard.ap-southeast-1.staging.privy.io%2F&nonce=24721d9137965e645e4f1e53655e78b6fca1530233a74021f795752bfcb6fdda] [263] [cloudflare] [104.18.20.237] [cloudflare] [2.145537857s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://recovery-staging.privy.io [302] [https://vercel.com/sso-api?url=https%3A%2F%2Frecovery-staging.privy.io%2F&nonce=676a0bd6e4d1eecd1a78093d64c492298e70a1d8b4bb051328e4b462eba4a354] [263] [cloudflare] [104.18.20.237] [cloudflare] [104.793001ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://support.tatum.io [302] [https://support.tatum.io/support/home] [103] [cloudflare] [172.66.0.145] [cloudflare] [2.228459341s] [Amazon S3,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Envoy,HSTS]
+
+## 307
+https://research.privy.io [307] [/stablecoin-report/] [15] [cloudflare] [104.18.20.237] [cloudflare] [96.152827ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://support.safeheron.com [307] [https://support.safeheron.com/help-center/] [15] [cloudflare] [172.64.147.209] [cloudflare] [2.121303005s] [Cloudflare,HSTS,HTTP/3,Vercel]
+
+## 308
+https://console.privy.io [308] [https://dashboard.privy.io/] [1283] [308 Permanent Redirect] [cloudflare] [104.18.21.237] [cloudflare] [1.069162263s] [Cloudflare]
+https://privy.io [308] [https://www.privy.io/] [15] [Vercel] [76.76.21.21] [56.751574ms] [HSTS,Vercel]
+https://www.staging.privy.io [308] [https://www.privy.io/] [15] [cloudflare] [104.18.21.237] [cloudflare] [109.280858ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+
+## 401
+https://wallets-demo.privy.io [401] [] [16396] [Password Protected] [cloudflare] [104.18.20.237] [cloudflare] [3.098250076s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+
+## 403
+https://assets.privy.io [403] [] [263] [cloudflare] [104.18.21.237] [cloudflare] [154.461247ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,Cloudflare Bot Management]
+https://blockchain.tatum.io [403] [] [18] [] [34.160.43.88] [90.713071ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://gateway.tatum.io [403] [] [18] [] [34.102.234.67] [2.154676587s] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://mail.production.tatum.io [403] [] [18] [] [34.102.234.67] [137.29574ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://privy-next-starter.privy.io [403] [] [5657] [Attention Required! | Cloudflare] [cloudflare] [104.18.21.237] [cloudflare] [50.062097ms] [Cloudflare,Cloudflare Bot Management]
+https://privy-react-starter.privy.io [403] [] [5657] [Attention Required! | Cloudflare] [cloudflare] [104.18.21.237] [cloudflare] [58.566403ms] [Cloudflare,Cloudflare Bot Management]
+https://privy-react-whitelabel-starter.privy.io [403] [] [5657] [Attention Required! | Cloudflare] [cloudflare] [104.18.20.237] [cloudflare] [61.525523ms] [Cloudflare,Cloudflare Bot Management]
+https://production.tatum.io [403] [] [18] [] [34.102.234.67] [104.354491ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://staging.privy.io [403] [] [59] [cloudflare] [104.18.21.237] [cloudflare] [3.099651384s] [Cloudflare,Cloudflare Bot Management,Vercel]
+https://trust.tatum.io [403] [] [5221] [Just a moment...] [cloudflare] [104.18.5.130] [cloudflare] [89.70567ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://test-mpcsnap.safeheron.com [403] [] [318] [403 Forbidden] [Tengine] [163.181.246.189] [1.237005746s] [Tengine]
+https://wildcard.production.tatum.io [403] [] [18] [] [34.102.234.67] [2.066491056s] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://www.production.tatum.io [403] [] [18] [] [34.102.234.67] [1.1282212s] [Google Cloud,Google Cloud CDN,HTTP/3]
+
+## 404
+https://api.privy.io [404] [] [2] [cloudflare] [104.18.20.237] [cloudflare] [40.782626ms] [Cloudflare,Cloudflare Bot Management]
+https://api.staging.privy.io [404] [] [2] [cloudflare] [104.18.21.237] [cloudflare] [50.315092ms] [Cloudflare,Cloudflare Bot Management]
+https://02-frankfurt-030-02.rpc.tatum.io [404] [] [43] [] [34.160.43.88] [63.142975ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://algorand-mainnet-algod.gateway.tatum.io [404] [] [0] [] [34.160.43.88] [73.730428ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://algorand-testnet-indexer.gateway.tatum.io [404] [] [0] [] [34.160.43.88] [128.78545ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://api.tatum.io [404] [] [43] [cloudflare] [104.26.8.97] [cloudflare] [137.204913ms] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://api-eu1.tatum.io [404] [] [43] [cloudflare] [104.26.8.97] [cloudflare] [143.497356ms] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://blackbird-demo-app.privy.io [404] [] [107] [cloudflare] [104.18.21.237] [cloudflare] [313.535129ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://blackbird-demo-console.privy.io [404] [] [107] [cloudflare] [104.18.20.237] [cloudflare] [330.160594ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://docs-legacy.privy.io [404] [] [107] [cloudflare] [104.18.20.237] [cloudflare] [334.911398ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://data.tatum.io [404] [] [30] [cloudflare] [104.26.9.97] [cloudflare] [1.485622305s] [Cloudflare,Google Cloud,Google Cloud CDN,HSTS,HTTP/3]
+https://engage.privy.io [404] [] [48081] [Open main menu] [cloudflare] [199.60.103.228] [250.043725ms] [Cloudflare,Cloudflare Bot Management,Google Analytics,Google Tag Manager,HSTS,HTTP/3,HubSpot,HubSpot CMS Hub]
+https://go.tatum.io [404] [] [11318] [Error 404 | Page not found] [cloudflare] [199.60.103.30] [1.357821298s] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3,HubSpot,HubSpot CMS Hub]
+https://ips.tatum.io [404] [] [0] [cloudflare] [172.67.70.215] [cloudflare] [1.127117159s] [Cloudflare,HTTP/3]
+https://management.tatum.io [404] [] [0] [] [34.111.225.232] [1.217284064s] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://me.staging.privy.io [404] [] [107] [cloudflare] [104.18.21.237] [cloudflare] [1.327340119s] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://privy.dashboard.privy.io [404] [] [2] [cloudflare] [104.18.24.69] [cloudflare] [68.483218ms] [Cloudflare,Cloudflare Bot Management]
+https://privy.home.privy.io [404] [] [2] [cloudflare] [104.18.25.69] [cloudflare] [63.522684ms] [Cloudflare,Cloudflare Bot Management]
+https://privy.dd-monitor-cookie.privy.io [404] [] [2] [cloudflare] [104.18.25.69] [cloudflare] [75.253564ms] [Cloudflare,Cloudflare Bot Management]
+https://privy.dashboard.staging.privy.io [404] [] [2] [cloudflare] [104.18.27.198] [cloudflare] [233.455597ms] [Cloudflare,HTTP/3]
+https://rpc.tatum.io [404] [] [0] [cloudflare] [172.67.70.215] [cloudflare] [88.767793ms] [Cloudflare,HTTP/3]
+https://taabish.recovery.staging.privy.io [404] [] [107] [cloudflare] [104.18.27.198] [cloudflare] [2.144873522s] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://test-network-webhook.safeheron.com [404] [] [9] [awselb/2.0] [23.221.227.182] [1.803235347s] [Amazon ELB,Amazon Web Services]
+https://wildcard.management.tatum.io [404] [] [0] [] [34.111.225.232] [2.23863037s] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://www.management.tatum.io [404] [] [0] [] [34.111.225.232] [1.168165623s] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://www.rpc.tatum.io [404] [] [43] [] [34.160.43.88] [106.142489ms] [Google Cloud,Google Cloud CDN,HTTP/3]
+https://www.recovery.staging.privy.io [404] [] [107] [cloudflare] [104.18.26.198] [cloudflare] [3.220205226s] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://zerodev-example.privy.io [404] [] [107] [cloudflare] [104.18.20.237] [cloudflare] [327.714346ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+
+## 500
+
+## 502
+
+## 503
+
