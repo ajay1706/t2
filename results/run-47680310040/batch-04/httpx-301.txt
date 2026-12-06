@@ -1,0 +1,3 @@
+https://www.squaretower.xyz [301] [https://www.squaretower.ai/] [0] [cloudflare] [172.67.187.164] [cloudflare] [295.501196ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://squaretower.xyz [301] [https://squaretower.ai/] [0] [cloudflare] [104.21.80.234] [cloudflare] [299.397807ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://testnet.somnex.xyz [301] [https://somnex.xyz/] [0] [cloudflare] [172.67.219.234] [cloudflare] [329.880956ms] [Cloudflare,HTTP/3]
