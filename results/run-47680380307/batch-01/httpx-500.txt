@@ -1,0 +1,2 @@
+https://indexer-api.explorer.testnet.bridge.alephium.org [500] [] [100] [] [34.90.198.199] [337.141303ms] [HSTS]
+https://indexer-api.explorer.bridge.alephium.org [500] [] [100] [] [34.141.176.99] [349.54379ms] [HSTS]
