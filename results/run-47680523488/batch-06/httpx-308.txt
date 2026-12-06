@@ -1,0 +1,6 @@
+https://dashboard.magic.link [308] [/login] [15] [cloudflare] [104.18.23.227] [cloudflare] [122.120831ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://docs.magic.link [308] [/home/welcome] [0] [cloudflare] [104.18.22.227] [cloudflare] [328.521831ms] [Cloudflare,Cloudflare Bot Management,HSTS,Vercel]
+https://www.dashboard.stagef.magic.link [308] [https://dashboard.stagef.magic.link/] [169] [308 Permanent Redirect] [cloudflare] [104.18.22.227] [cloudflare] [1.10215899s] [Cloudflare,HSTS]
+https://www.dashboard.magic.link [308] [https://dashboard.magic.link/] [169] [308 Permanent Redirect] [cloudflare] [104.18.23.227] [cloudflare] [2.074825345s] [Cloudflare,HSTS]
+https://www.dev.magic.link [308] [https://dev.magic.link/] [169] [308 Permanent Redirect] [cloudflare] [104.18.22.227] [cloudflare] [2.100981785s] [Cloudflare,HSTS]
+https://www.okto.tech [308] [https://okto.tech/] [54] [Framer/44d49c4] [31.43.160.6] [2.163932036s] [Framer Sites,HSTS,HTTP/3,React]
