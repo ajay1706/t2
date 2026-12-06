@@ -1,0 +1,1 @@
+https://www.takenos.com [308] [https://takenos.com/] [56] [Framer/44d49c4] [31.43.161.6] [78.928508ms] [Framer Sites,HSTS,HTTP/3,React]
