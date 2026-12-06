@@ -1,0 +1,11 @@
+https://api.xrpl.to
+https://app.xrpaynet.com
+https://dev.xrpl.to
+https://images.xrpaynet.com
+https://sp-bounce.xrpaynet.com
+https://sp-track.xrpaynet.com
+https://status.xrpl.to
+https://www.xrpaynet.com
+https://www.xrpl.to
+https://xrpaynet.com
+https://xrpl.to
