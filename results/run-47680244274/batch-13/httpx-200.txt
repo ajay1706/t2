@@ -1,0 +1,5 @@
+https://pro.woofi.com [200] [] [3189] [WOOFi Pro] [nginx] [8.232.22.139] [190.27788ms] [Google Cloud,Google Cloud CDN,HTTP/3,Nginx]
+https://testnet-pro.woofi.com [200] [] [3189] [WOOFi Pro] [nginx] [34.149.187.252] [198.469134ms] [Google Cloud,Google Cloud CDN,HTTP/3,Nginx]
+https://woofi.com [200] [] [9189] [WOOFi | Cross-chain DEX for swaps, earn, stake & perps] [] [34.146.160.181] [375.523728ms] [HSTS]
+https://api.woofi.com [200] [] [38] [gunicorn] [34.160.116.97] [473.572352ms] [Google Cloud,Google Cloud CDN,HTTP/3,Python,gunicorn]
+https://widget-api.woofi.com [200] [] [38] [gunicorn] [34.160.116.97] [524.055732ms] [Google Cloud,Google Cloud CDN,HTTP/3,Python,gunicorn]
