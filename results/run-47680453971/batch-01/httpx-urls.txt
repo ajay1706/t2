@@ -1,0 +1,15 @@
+https://aqua.net
+https://ashigaru.rs
+https://asigna.io
+https://bitcoin-multisig-api-mainnet.asigna.io
+https://bitcoin-multisig-api-testnet.asigna.io
+https://btc.asigna.io
+https://mail.ashigaru.rs
+https://pay.aqua.net
+https://stacks-multisig-api.asigna.io
+https://stx.asigna.io
+https://verify.asigna.io
+https://www.aqua.net
+https://www.ashigaru.rs
+https://www.asigna.io
+https://zec.asigna.io

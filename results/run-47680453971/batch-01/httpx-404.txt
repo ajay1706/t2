@@ -1,0 +1,3 @@
+https://bitcoin-multisig-api-testnet.asigna.io [404] [] [27] [nginx/1.24.0 (Ubuntu)] [88.99.209.125] [360.749524ms] [HSTS,Nginx:1.24.0,Ubuntu]
+https://bitcoin-multisig-api-mainnet.asigna.io [404] [] [27] [nginx/1.24.0 (Ubuntu)] [88.99.209.125] [376.33936ms] [HSTS,Nginx:1.24.0,Ubuntu]
+https://stacks-multisig-api.asigna.io [404] [] [27] [nginx/1.24.0 (Ubuntu)] [88.99.209.125] [301.32909ms] [HSTS,Nginx:1.24.0,Ubuntu]
