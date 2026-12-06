@@ -1,0 +1,7 @@
+https://ablink.news.sendwave.com [404] [] [146] [404 Not Found] [nginx] [65.8.180.88] [cloudfront] [138.775318ms] [Amazon CloudFront,Amazon Web Services,Nginx]
+https://ablink.info.sendwave.com [404] [] [146] [404 Not Found] [nginx] [65.8.180.17] [cloudfront] [156.542562ms] [Amazon CloudFront,Amazon Web Services,Nginx]
+https://18952360.news.sendwave.com [404] [] [146] [404 Not Found] [nginx] [65.8.180.119] [cloudfront] [173.646039ms] [Amazon CloudFront,Amazon Web Services,Nginx]
+https://email.darkwing-prod.sendwave.com [404] [] [19] [] [34.102.239.211] [118.310983ms]
+https://email.sendwave.com [404] [] [19] [] [34.110.180.34] [193.464804ms]
+https://frontplugin.staging.sendwave.com [404] [] [0] [cloudflare] [104.18.29.88] [cloudflare] [160.503661ms] [Cloudflare,HSTS,HTTP/3]
+https://landing.sendwave.com [404] [] [9] [cloudflare] [104.18.34.217] [cloudflare] [94.975343ms] [Cloudflare,Cloudflare Bot Management]

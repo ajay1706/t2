@@ -1,0 +1,1 @@
+https://sendwave.com [301] [https://www.sendwave.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.26.76] [cloudflare] [36.814424ms] [Cloudflare,HSTS]
