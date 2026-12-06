@@ -1,0 +1,1 @@
+https://www.wavex.fi [308] [https://wavex.fi/] [53] [Framer/44d49c4] [31.43.161.6] [94.202255ms] [Framer Sites,HSTS,HTTP/3,React]
