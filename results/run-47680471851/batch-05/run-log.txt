@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 18:08:55 UTC 2026
+[+] Run ID: 47680471851
+[+] Batch name: batch-05
+[+] Batch targets:
+grinplusplus.github.io
+kaspa-ng.org
+kaspium.io
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 18:10:26 UTC 2026
+[+] HTTPX input count: 25
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 18:10:28 UTC 2026
+[+] httpx line count: 10
+[+] Batch completed: Sun Dec  6 18:10:28 UTC 2026
