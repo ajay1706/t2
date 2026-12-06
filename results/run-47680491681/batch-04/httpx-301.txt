@@ -1,0 +1,6 @@
+https://rgs.zeusln.com [301] [https://zeusln.com] [162] [301 Moved Permanently] [nginx] [50.116.41.119] [181.943639ms] [Nginx]
+https://blog.zeusln.com [301] [https://zeusln.com/blog/] [169] [301 Moved Permanently] [nginx/1.26.3] [139.144.53.218] [235.32293ms] [Nginx:1.26.3]
+https://www.zeusln.com [301] [https://zeusln.com/] [169] [301 Moved Permanently] [nginx/1.26.3] [139.144.53.218] [121.242958ms] [HSTS,Nginx:1.26.3]
+https://www.zingolabs.org [301] [https://zingolabs.org/] [162] [301 Moved Permanently] [GitHub.com] [185.199.108.153] [141.384819ms] [Fastly,GitHub Pages,Varnish]
+http://autodiscover.zingolabs.org [301] [https://autodiscover.zingolabs.org/] [24] [nginx] [35.214.216.115] [205.824719ms] [Nginx]
+http://pubkey.zeusln.com [301] [https://pubkey.zeusln.com/] [162] [301 Moved Permanently] [nginx] [139.177.207.173] [40.390001ms] [Nginx]

@@ -1,0 +1,7 @@
+https://autoconfig.sovran.money [301] [https://privateemail.com/] [0] [BigIP] [198.54.122.136] [104.114509ms] [F5 BigIP,HSTS]
+https://community.speed.app [301] [https://community.speed.app/] [167] [301 Moved Permanently] [cloudflare] [185.158.133.1] [107.877579ms] [Cloudflare]
+https://mail.sovran.money [301] [https://privateemail.com/] [0] [BigIP] [198.54.122.136] [111.139962ms] [F5 BigIP,HSTS]
+https://autodiscover.sovran.money [301] [https://privateemail.com/] [0] [BigIP] [198.54.122.136] [148.96376ms] [F5 BigIP,HSTS]
+https://speed.app [301] [https://www.speed.app/] [167] [301 Moved Permanently] [cloudflare] [104.18.0.51] [cloudflare] [72.775675ms] [Cloudflare]
+https://www.specter.solutions [301] [https://specter.solutions/] [41] [Netlify] [52.52.192.191] [156.692103ms] [HSTS,Netlify]
+https://xautengagement.speed.app [301] [/streaks] [0] [cloudflare] [104.18.1.51] [cloudflare] [1.095695499s] [Cloudflare,Cloudflare Bot Management,HSTS]
