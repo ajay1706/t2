@@ -1,0 +1,3 @@
+https://docs.dem.exchange [301] [https://guide.dem.exchange:443/] [0] [] [34.111.247.248] [45.087154ms] [HTTP/3]
+https://drift.trade [301] [https://www.drift.trade/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [92.502416ms] [Cloudflare,HSTS,HTTP/3]
+http://testnet.app.dem.exchange [301] [https://testnet.app.dem.exchange:443/] [0] [] [34.111.247.248] [15.068582ms]
