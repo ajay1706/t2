@@ -1,0 +1,2 @@
+https://app-gcp.reya.xyz [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapp-gcp.reya.xyz%2F&nonce=521dfb41aabe20c9b3c987fdb3d35f55aa118ae00a258fa9f53e6056864ac79e] [263] [Vercel] [216.150.16.1] [106.932545ms] [HSTS,Vercel]
+https://app.rocky.exchange [302] [https://app.rocky.exchange/trade] [154] [302 Found] [nginx/1.24.0 (Ubuntu)] [57.180.177.100] [509.520428ms] [HSTS,Nginx:1.24.0,Ubuntu]
