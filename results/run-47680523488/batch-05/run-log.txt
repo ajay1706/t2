@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 18:13:54 UTC 2026
+[+] Run ID: 47680523488
+[+] Batch name: batch-05
+[+] Batch targets:
+immutable.com
+iofinnet.com
+komainu.com
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 18:16:56 UTC 2026
+[+] HTTPX input count: 796
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 18:19:44 UTC 2026
+[+] httpx line count: 169
+[+] Batch completed: Sun Dec  6 18:19:45 UTC 2026
