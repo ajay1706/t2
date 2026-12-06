@@ -1,0 +1,6 @@
+http://bytes.bluewallet.io [308] [https://bytes.bluewallet.io:8445/] [0] [Caddy] [65.109.99.229] [337.374555ms] [Caddy]
+http://electrumz.bluewallet.io [308] [https://electrumz.bluewallet.io:8443/] [0] [Caddy] [134.122.78.233] [314.987963ms] [Caddy]
+http://electrum2.bluewallet.io [308] [https://electrum2.bluewallet.io:444/] [0] [Caddy] [65.109.99.229] [340.224526ms] [Caddy]
+http://electrum1.bluewallet.io [308] [https://electrum1.bluewallet.io/] [0] [Caddy] [65.109.99.229] [346.861722ms] [Caddy]
+http://electrum3.bluewallet.io [308] [https://electrum3.bluewallet.io/] [0] [Caddy] [65.109.99.229] [341.929084ms] [Caddy]
+https://www.blixtwallet.com [308] [https://www.blixtwallet.com/] [0] [cloudflare] [172.67.148.15] [cloudflare] [413.039838ms] [Cloudflare,HTTP/3]
