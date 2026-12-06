@@ -1,0 +1,1 @@
+https://strikefinance.org [308] [https://www.strikefinance.org/] [15] [cloudflare] [172.66.41.43] [cloudflare] [182.162174ms] [Cloudflare,HSTS,HTTP/3,Vercel]

@@ -1,0 +1,2 @@
+http://autodiscover.synfutures.com [301] [https://autodiscover.synfutures.com/] [0] [Microsoft-HTTPAPI/2.0] [52.96.113.152] [25.666362ms] [Microsoft HTTPAPI:2.0]
+https://trade.synfutures.com [301] [http://oyster.synfutures.com/] [0] [AmazonS3] [3.163.24.29] [cloudfront] [114.32028ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
