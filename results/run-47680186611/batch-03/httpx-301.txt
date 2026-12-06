@@ -1,0 +1,2 @@
+https://foxify.trade [301] [https://www.foxify.trade] [59] [ip-10-123-125-109.ec2.internal] [3.33.251.168] [30.778187ms]
+https://www.fulcrom.finance [301] [https://fulcrom.finance/] [167] [301 Moved Permanently] [cloudflare] [104.18.14.176] [cloudflare] [38.08722ms] [Cloudflare,HSTS]

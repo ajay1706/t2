@@ -1,0 +1,5 @@
+https://api.fulcrom.finance [404] [] [18] [cloudflare] [104.18.15.176] [cloudflare] [63.859727ms] [Cloudflare,HSTS]
+https://info.fulcrom.finance [404] [] [139] [Error] [cloudflare] [104.18.15.176] [cloudflare] [74.778962ms] [Cloudflare,HSTS]
+https://api.foxify.trade [404] [] [139] [Error] [openresty] [20.243.130.40] [497.557123ms] [Express,Nginx,Node.js,OpenResty]
+https://nft.foxify.trade [404] [] [63] [openresty] [20.243.130.40] [622.670166ms] [Express,Nginx,Node.js,OpenResty]
+https://services.foxify.trade [404] [] [139] [Error] [openresty] [20.243.130.40] [9.511253871s] [Express,Nginx,Node.js,OpenResty]

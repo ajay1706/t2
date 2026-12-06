@@ -1,0 +1,6 @@
+https://docs.fulcrom.finance [307] [https://docs.fulcrom.finance/fulcrom-finance/] [15] [cloudflare] [104.18.15.176] [cloudflare] [133.514155ms] [Cloudflare,HSTS,Vercel]
+https://legacy.foxify.trade [307] [/en/staking] [15] [Vercel] [216.150.16.129] [254.966582ms] [HSTS,Vercel]
+https://kodiak.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.16.193] [819.010003ms] [HSTS,Vercel]
+https://perptools.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.16.1] [836.87807ms] [HSTS,Vercel]
+https://staging.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.16.129] [5.917509241s] [HSTS,Vercel]
+https://what.foxify.trade [307] [/en/perp/PERP_BTC_USDC] [15] [Vercel] [216.150.16.1] [911.256501ms] [HSTS,Vercel]
