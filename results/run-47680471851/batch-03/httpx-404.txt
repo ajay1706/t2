@@ -1,0 +1,5 @@
+https://api.quests.firo.org [404] [] [52] [railway-hikari] [153.52.255.107] [313.884386ms]
+https://dimension.firo.org [404] [] [19] [] [140.82.33.87] [322.283774ms] [HTTP/3]
+https://fcs.firo.org [404] [] [4463] [Jinja CoreUI -  Error 500  | AppSeed] [nginx/1.18.0] [138.201.249.162] [322.107698ms] [Nginx:1.18.0,Prism,jsDelivr]
+https://goneb.firo.org [404] [] [19] [] [140.82.33.87] [336.536268ms] [HTTP/3]
+https://stats.firo.org [404] [] [19] [] [140.82.33.87] [319.001822ms] [HTTP/3]
