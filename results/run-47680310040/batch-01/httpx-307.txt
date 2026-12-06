@@ -1,0 +1,2 @@
+https://docs.pingu.exchange [307] [https://docs.pingu.exchange/pingu-exchange-docs/] [15] [cloudflare] [104.18.40.47] [cloudflare] [264.592208ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://www.pingu.exchange [307] [https://pingu.exchange/] [15] [Vercel] [76.76.21.21] [467.478894ms] [HSTS,Vercel]

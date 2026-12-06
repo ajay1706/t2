@@ -1,0 +1,1 @@
+https://auth.pingu.exchange [302] [https://pingu.exchange/] [45] [cloudflare] [172.64.153.85] [cloudflare] [693.897562ms] [Auth0,Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
