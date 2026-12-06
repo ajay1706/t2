@@ -1,0 +1,6 @@
+https://feedback.decibel.trade [301] [https://app.decibel.trade/feedback/] [167] [301 Moved Permanently] [cloudflare] [172.67.144.210] [cloudflare] [61.382538ms] [Cloudflare]
+https://blog.derive.xyz [301] [https://insights.derive.xyz/] [167] [301 Moved Permanently] [cloudflare] [104.26.15.65] [cloudflare] [83.705284ms] [Cloudflare]
+https://docs.dydx.trade [301] [https://docs.dydx.xyz] [528] [301 Moved Permanently] [cloudflare] [172.66.166.30] [cloudflare] [91.683847ms] [Cloudflare,Cloudflare Browser Insights]
+https://app.dydx.trade [301] [https://dydx.trade/] [15] [cloudflare] [104.20.40.161] [cloudflare] [210.185894ms] [Cloudflare,HSTS,Vercel]
+https://pro.derive.xyz [301] [https://app.derive.xyz/] [15] [Vercel] [216.150.16.1] [168.325227ms] [HSTS,Vercel]
+https://www.dydx.trade [301] [https://dydx.trade/] [15] [cloudflare] [104.20.40.161] [cloudflare] [135.751803ms] [Cloudflare,HSTS,Vercel]
