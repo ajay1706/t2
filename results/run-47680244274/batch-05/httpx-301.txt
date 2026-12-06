@@ -1,0 +1,2 @@
+https://idxsolana.io [301] [https://www.idxsolana.io/] [162] [301 Moved Permanently] [nginx] [13.206.188.215] [738.444822ms] [Nginx]
+https://www.halfmoondex.com [301] [https://halfmoondex.com:443/] [134] [301 Moved Permanently] [awselb/2.0] [52.192.133.203] [463.689218ms] [Amazon ELB,Amazon Web Services]
