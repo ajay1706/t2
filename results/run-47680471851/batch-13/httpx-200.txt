@@ -1,0 +1,3 @@
+https://aqua.sideswap.io [200] [] [0] [cloudflare] [104.26.1.128] [cloudflare] [779.96771ms] [Cloudflare]
+https://sideswap.io [200] [] [94637] [SideSwap - Settlement infrastructure of the Liquid Network] [cloudflare] [104.26.1.128] [cloudflare] [925.512208ms] [Cloudflare]
+https://testnet.sideswap.io [200] [] [97262] [SideSwap - Settlement infrastructure of the Liquid Network] [cloudflare] [104.26.1.128] [cloudflare] [1.051156699s] [Cloudflare]

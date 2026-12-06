@@ -1,0 +1,2 @@
+https://electrs.sideswap.io [403] [] [555] [403 Forbidden] [nginx/1.26.3] [94.130.175.250] [567.421913ms] [Nginx:1.26.3]
+https://ci.sideswap.io [403] [] [153] [403 Forbidden] [nginx/1.26.3] [94.130.175.250] [651.742083ms] [Nginx:1.26.3]

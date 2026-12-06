@@ -1,0 +1,11 @@
+https://api-testnet.sideswap.io
+https://api.sideswap.io
+https://app.sideswap.io
+https://aqua.sideswap.io
+https://ci.sideswap.io
+https://cn.sideswap.io
+https://cn1.sideswap.io
+https://electrs.sideswap.io
+https://sideswap.io
+https://testnet.sideswap.io
+https://www.sideswap.io
