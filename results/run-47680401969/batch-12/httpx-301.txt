@@ -1,0 +1,4 @@
+https://files.peakd.com [301] [https://www.backblaze.com/b2/cloud-storage.html] [0] [cloudflare] [104.21.58.114] [cloudflare] [141.017299ms] [Cloudflare,HSTS,HTTP/3]
+http://mail.phiwallet.com [301] [https://mail.google.com/a/phiwallet.com] [236] [301 Moved] [ghs] [192.179.16.121] [google] [46.167034ms]
+https://www.peakd.com [301] [https://peakd.com/] [167] [301 Moved Permanently] [cloudflare] [104.21.58.114] [cloudflare] [79.674302ms] [Cloudflare,HSTS]
+https://www.phiwallet.com [301] [https://phiwallet.com:443/] [134] [301 Moved Permanently] [cloudflare] [104.21.49.124] [cloudflare] [487.062467ms] [Cloudflare,HTTP/3]

@@ -1,0 +1,2 @@
+https://flower-transaction-testnet.safe.oasis.io [503] [] [25] [awselb/2.0] [54.88.235.194] [197.745039ms] [Amazon ELB,Amazon Web Services]
+https://flower-transaction.safe.oasis.io [503] [] [25] [awselb/2.0] [54.165.213.22] [197.395761ms] [Amazon ELB,Amazon Web Services]

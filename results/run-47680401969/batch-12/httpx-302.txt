@@ -1,0 +1,6 @@
+https://link.business.phiwallet.com [302] [https://link.business.phiwallet.com/@phibusiness] [0] [fiber] [18.154.110.30] [cloudfront] [422.641044ms] [Amazon CloudFront,Amazon Web Services]
+https://applink.phiwallet.com [302] [https://www.phiwallet.com/en] [0] [fiber] [13.225.47.80] [cloudfront] [495.704864ms] [Amazon CloudFront,Amazon Web Services]
+https://phiwallet.com [302] [/en/] [0] [cloudflare] [172.67.162.253] [cloudflare] [540.054291ms] [Cloudflare,HSTS,HTTP/3]
+https://link.phiwallet.com [302] [https://www.phiwallet.com/en] [0] [fiber] [18.160.181.17] [cloudfront] [587.601898ms] [Amazon CloudFront,Amazon Web Services]
+https://plausible.peakd.com [302] [/login] [439] [cloudflare] [172.67.159.102] [cloudflare] [537.073782ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://survey.phiwallet.com [302] [https://phiwallet.com] [43] [cloudflare] [216.24.57.16] [412.927665ms] [Cloudflare,HSTS,HTTP/3,Render]

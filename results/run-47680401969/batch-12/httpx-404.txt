@@ -1,0 +1,6 @@
+https://embed.peakd.com [404] [] [12585] [PeakD Embed] [cloudflare] [104.21.58.114] [cloudflare] [160.88506ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://chat-api.peakd.com [404] [] [63] [nginx/1.18.0 (Ubuntu)] [65.109.162.210] [465.430528ms] [Express,Nginx:1.18.0,Node.js,Ubuntu]
+https://docs.phiwallet.com [404] [] [107] [Vercel] [216.150.1.129] [556.939078ms] [HSTS,Vercel]
+https://genie-api.peakd.com [404] [] [63] [cloudflare] [172.67.159.102] [cloudflare] [701.456929ms] [Cloudflare,Express,HSTS,HTTP/3,Node.js]
+https://img.updates.phiwallet.com [404] [] [9] [cloudflare] [104.17.157.243] [cloudflare] [849.42416ms] [Cloudflare]
+https://r.updates.phiwallet.com [404] [] [9] [envoy] [172.246.243.65] [750.337771ms] [Envoy]

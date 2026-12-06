@@ -1,0 +1,4 @@
+https://assets.oasis.io [403] [] [111] [AmazonS3] [3.170.103.95] [cloudfront] [390.409935ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3]
+https://faucet.testnet.oasis.io [403] [] [5244] [Just a moment...] [cloudflare] [104.26.3.42] [cloudflare] [125.367635ms] [Cloudflare]
+https://flower-transaction-testnet.safe.stg.oasis.io [403] [] [146] [403 Forbidden] [] [95.217.173.71] [482.461291ms] [HSTS]
+https://flower-transaction.safe.stg.oasis.io [403] [] [146] [403 Forbidden] [] [95.217.173.71] [472.220931ms] [HSTS]
