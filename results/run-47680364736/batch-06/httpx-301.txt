@@ -1,0 +1,6 @@
+https://bridge.walletverse.io [301] [https://walletverse.io] [162] [301 Moved Permanently] [nginx] [64.225.51.235] [742.260535ms] [Nginx]
+https://dev-bridge.walletverse.io [301] [https://walletverse.io] [162] [301 Moved Permanently] [nginx] [64.225.51.235] [908.695041ms] [Nginx]
+https://www.bridge.walletverse.io [301] [https://walletverse.io] [162] [301 Moved Permanently] [nginx] [64.225.51.235] [813.901065ms] [Nginx]
+https://www.dev-bridge.walletverse.io [301] [https://walletverse.io] [162] [301 Moved Permanently] [nginx] [64.225.51.235] [897.382229ms] [Nginx]
+https://www.wemixplay.com [301] [https://wemixplay.com/] [0] [] [150.171.110.150] [58.577503ms] [Azure,Azure Front Door]
+https://www.walletverse.io [301] [https://walletverse.io] [0] [Apache/2.4.41 (Ubuntu)] [46.62.151.88] [1.068715977s] [Apache HTTP Server:2.4.41,Ubuntu]
