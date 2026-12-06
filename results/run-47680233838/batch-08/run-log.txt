@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 17:56:10 UTC 2026
+[+] Run ID: 47680233838
+[+] Batch name: batch-08
+[+] Batch targets:
+nado.xyz
+orderly.network
+pacifica.fi
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 17:57:44 UTC 2026
+[+] HTTPX input count: 866
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 17:58:59 UTC 2026
+[+] httpx line count: 151
+[+] Batch completed: Sun Dec  6 17:58:59 UTC 2026
