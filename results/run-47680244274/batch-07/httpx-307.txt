@@ -1,0 +1,2 @@
+https://miracletrade.com [307] [https://www.miracletrade.com/] [15] [Vercel] [216.150.1.1] [147.144633ms] [HSTS,Vercel]
+https://app.miracletrade.com [307] [/hyperliquid/perps/BTC] [52213] [Miracle - Trading Reimagined] [Vercel] [216.150.1.193] [562.093065ms] [Amazon S3,Amazon Web Services,HSTS,Next.js,Node.js,React,Vercel,Webpack]
