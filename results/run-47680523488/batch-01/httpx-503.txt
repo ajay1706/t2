@@ -1,0 +1,2 @@
+https://verifier.circle.com [503] [] [190] [503 Service Temporarily Unavailable] [cloudflare] [104.18.26.249] [cloudflare] [1.178522932s] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://verifier-sandbox.circle.com [503] [] [592] [503 Service Temporarily Unavailable] [cloudflare] [104.18.26.249] [cloudflare] [3.152846566s] [Cloudflare,Cloudflare Bot Management,HSTS]
