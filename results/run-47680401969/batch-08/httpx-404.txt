@@ -1,0 +1,2 @@
+https://indexer.testnet.namada.net [404] [] [0] [awselb/2.0] [13.226.209.80] [cloudfront] [190.236111ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services,HSTS]
+https://masp.testnet.namada.net [404] [] [0] [awselb/2.0] [13.226.209.58] [cloudfront] [214.309654ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services,HSTS]

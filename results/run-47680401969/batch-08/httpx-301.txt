@@ -1,0 +1,8 @@
+https://testnet.namada.net [301] [https://namada.net/testnets] [534] [301 Moved Permanently] [cloudflare] [104.21.51.139] [cloudflare] [53.536968ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://blog.namada.net [301] [https://namada.net/blog] [57] [openresty] [151.101.131.7] [fastly] [62.465731ms] [Nginx,OpenResty,Varnish]
+https://ceremony.namada.net [301] [https://namada.net/trusted-setup] [534] [301 Moved Permanently] [cloudflare] [172.67.181.40] [cloudflare] [61.612076ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.namada.net [301] [https://namada.net/] [534] [301 Moved Permanently] [cloudflare] [172.67.181.40] [cloudflare] [69.855649ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.docs.namada.net [301] [https://www.docs.namada.net/] [534] [301 Moved Permanently] [cloudflare] [104.21.51.139] [cloudflare] [31.139879ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.specs.namada.net [301] [https://www.specs.namada.net/] [534] [301 Moved Permanently] [cloudflare] [172.67.181.40] [cloudflare] [23.091356ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.nault.cc [301] [https://nault.cc/] [529] [301 Moved Permanently] [cloudflare] [104.21.33.180] [cloudflare] [89.810998ms] [Cloudflare,Cloudflare Browser Insights,Fastly,GitHub Pages,HTTP/3,Varnish]
+https://community.namada.net [301] [https://namada.net/community/docs] [48] [Netlify] [98.84.224.111] [151.460733ms] [HSTS,Netlify]
