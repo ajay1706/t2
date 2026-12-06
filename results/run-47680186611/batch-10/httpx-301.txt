@@ -1,0 +1,3 @@
+http://autodiscover.sunx.io [301] [https://autodiscover.sunx.io/] [0] [Microsoft-HTTPAPI/2.0] [52.96.79.184] [2.235871ms] [Microsoft HTTPAPI:2.0]
+https://sunx.io [301] [https://www.sunx.io/] [166] [301 Moved Permanently] [openresty] [13.196.134.58] [529.896307ms] [Nginx,OpenResty]
+https://www.standx.com [301] [https://standx.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.13.217] [cloudflare] [63.229094ms] [Cloudflare,HTTP/3]
