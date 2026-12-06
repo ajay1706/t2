@@ -1,0 +1,2 @@
+https://xyra.now [307] [https://www.xyra.now/] [15] [Vercel] [216.198.79.1] [167.945806ms] [HSTS,Vercel]
+https://ref.zar.app [307] [https://www.zar.app/download] [0] [openresty] [44.252.253.233] [272.154542ms] [HSTS,Nginx,OpenResty]
