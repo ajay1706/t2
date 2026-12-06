@@ -1,0 +1,3 @@
+https://docs.defly.app [307] [https://defly.gitbook.io/defly-manual/] [15] [cloudflare] [172.64.147.209] [cloudflare] [136.121668ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://doc-pay.echooo.xyz [307] [https://doc-pay.echooo.xyz/echooopay/] [15] [cloudflare] [104.18.40.47] [cloudflare] [170.105923ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://dropfi.app [307] [https://www.dropfi.app/] [15] [Vercel] [216.150.1.1] [161.609006ms] [HSTS,Vercel]
