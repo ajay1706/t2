@@ -1,0 +1,5 @@
+https://safepal.com [302] [https://www.safepal.com/en] [67] [cloudflare] [104.18.30.199] [cloudflare] [233.339089ms] [Cloudflare,HSTS]
+https://devtestx.safepal.com [302] [/en/] [45] [cloudflare] [104.18.31.199] [cloudflare] [233.861395ms] [Cloudflare,HSTS]
+https://m.safepal.com [302] [https://www.safepal.com/en] [67] [cloudflare] [104.18.31.199] [cloudflare] [264.637079ms] [Cloudflare,HSTS]
+https://mail.prokey.io [302] [https://mail.yandex.ru/?pdd_domain=prokey.io] [66] [cloudflare] [104.21.32.222] [cloudflare] [774.521139ms] [Cloudflare,HSTS,HTTP/3]
+https://www.safepal.com [302] [/en] [44] [cloudflare] [104.18.31.199] [cloudflare] [235.780687ms] [Cloudflare,HSTS]
