@@ -1,0 +1,5 @@
+https://desk.exchange [301] [https://clob.desk.exchange/] [167] [301 Moved Permanently] [cloudflare] [104.21.12.22] [cloudflare] [37.424569ms] [Cloudflare]
+https://beta.electra.trade [301] [https://app.electra.trade/] [167] [301 Moved Permanently] [cloudflare] [104.26.15.179] [cloudflare] [55.452708ms] [Cloudflare]
+https://electra.trade [301] [https://electra.exchange/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [86.0544ms] [Cloudflare,HSTS,HTTP/3]
+https://events.electra.trade [301] [https://electra.trade/events] [167] [301 Moved Permanently] [cloudflare] [104.26.15.179] [cloudflare] [56.718402ms] [Cloudflare]
+https://www.electra.trade [301] [https://electra.exchange/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [114.858346ms] [Cloudflare,HSTS,HTTP/3]
