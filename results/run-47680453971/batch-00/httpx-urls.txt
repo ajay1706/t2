@@ -1,0 +1,12 @@
+http://autodiscover.8333.mobi
+http://mempool.8333.mobi
+http://mempool1.8333.mobi
+https://8333.mobi
+https://acinq.co
+https://bennu.8333.mobi
+https://code.8333.mobi
+https://phoenix.acinq.co
+https://platform.8333.mobi
+https://starblocks.acinq.co
+https://web.8333.mobi
+https://www.8333.mobi
