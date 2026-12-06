@@ -1,0 +1,3 @@
+https://docs.getpara.com [308] [/v3/introduction/welcome] [0] [Vercel] [66.33.60.129] [355.49702ms] [Cloudflare,HSTS,Vercel]
+https://getpara.com [308] [https://www.getpara.com/] [15] [Vercel] [216.150.1.1] [64.663101ms] [HSTS,Vercel]
+https://www.gelato.cloud [308] [https://gelato.cloud/] [57] [Framer/44d49c4] [31.43.160.6] [204.833196ms] [Framer Sites,HSTS,HTTP/3,React]

@@ -1,0 +1,6 @@
+https://app.staging.gelato.cloud [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapp.staging.gelato.cloud%2F&nonce=07c603ef9ed5d516b07afb837aa74f1b2e7986fcabbc4de4146ef5d12d7c34dc] [263] [Vercel] [216.150.1.193] [185.15411ms] [HSTS,Vercel]
+https://app.develop.gelato.cloud [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fapp.develop.gelato.cloud%2F&nonce=a237470d1d48cf740092422d314d116884459060d300d61689e186b96faa675d] [263] [Vercel] [216.150.1.193] [250.481278ms] [HSTS,Vercel]
+https://auth.preprod.fordefi.com [302] [https://preprod.fordefi.com/] [50] [cloudflare] [172.64.144.74] [cloudflare] [321.91232ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://auth.fordefi.com [302] [https://fordefi.com/] [42] [cloudflare] [172.64.144.74] [cloudflare] [353.679383ms] [Auth0,Cloudflare,HSTS,HTTP/3]
+https://documentation.fordefi.com [302] [https://documentation.fordefi.com/redoc] [0] [CloudFront] [143.204.204.35] [cloudfront] [37.924112ms] [Amazon CloudFront,Amazon Web Services]
+https://w3f.status.gelato.cloud [302] [https://incidents.betterstack.com?unpublished-status-page=true] [0] [] [167.235.220.62] [464.614619ms] [HSTS]
