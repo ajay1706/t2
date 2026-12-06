@@ -1,0 +1,4 @@
+https://cloudfront-pro.apex.exchange [404] [] [19] [] [108.138.94.52] [cloudfront] [680.64738ms] [Amazon ALB,Amazon CloudFront,Amazon Web Services]
+https://prod-gateway.antarctic.exchange [404] [] [136] [cloudflare] [104.26.3.132] [cloudflare] [258.442136ms] [Cloudflare]
+https://quote.omni.apex.exchange [404] [] [19] [] [138.113.24.210] [wangsu] [620.504939ms]
+https://tg-testnet.pro.apex.exchange [404] [] [19] [] [138.113.24.210] [wangsu] [1.460325062s]

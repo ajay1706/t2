@@ -1,0 +1,5 @@
+http://autodiscover.apex.exchange [302] [https://autodiscover-service.mail.us-east-1.awsapps.com:443/] [110] [302 Found] [awselb/2.0] [3.211.16.190] [128.096476ms] [Amazon ELB,Amazon Web Services]
+https://email.antarctic.exchange [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [awselb/2.0] [15.197.155.180] [163.785593ms] [Amazon ELB,Amazon Web Services]
+https://news.apex.exchange [302] [https://bitly.com/pages/landing/branded-short-domains-powered-by-bitly?bsd=news.apex.exchange] [116] [nginx] [67.199.248.12] [180.154814ms] [HSTS,HTTP/3,Nginx]
+https://redash.operation.aark.digital [302] [https://redash.operation.aark.digital/login?next=https%3A%2F%2Fredash.operation.aark.digital%2F] [323] [Redirecting...] [nginx/1.26.1] [34.36.124.248] [212.758074ms] [Google Cloud,Google Cloud CDN,HTTP/3,Nginx:1.26.1]
+https://support.antarctic.exchange [302] [https://support.antarctic.exchange/en/] [0] [cloudflare] [172.64.150.18] [cloudflare] [488.456386ms] [Cloudflare,Cloudflare Bot Management,HSTS]
