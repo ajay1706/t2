@@ -1,0 +1,7 @@
+https://blog.nu.fi [301] [https://nu.fi/blog] [167] [301 Moved Permanently] [cloudflare] [104.26.12.202] [cloudflare] [82.195611ms] [Cloudflare,HSTS,HTTP/3]
+https://link.onto.app [301] [/en/link] [116] [nginx/1.28.0] [35.240.178.219] [792.948054ms] [Express,Nginx:1.28.0,Node.js]
+https://onto.app [301] [/en] [111] [nginx/1.28.0] [35.240.178.219] [754.90066ms] [Express,HSTS,Nginx:1.28.0,Node.js]
+https://www.nu.fi [301] [https://nu.fi/] [167] [301 Moved Permanently] [cloudflare] [104.26.12.202] [cloudflare] [61.565267ms] [Cloudflare,HSTS,HTTP/3]
+https://www.onto.app [301] [/en] [111] [nginx/1.28.0] [35.240.178.219] [696.286137ms] [Express,HSTS,Nginx:1.28.0,Node.js]
+http://autodiscover.nu.fi [301] [https://autodiscover.nu.fi/] [167] [301 Moved Permanently] [cloudflare] [104.26.12.202] [cloudflare] [24.968231ms] [Cloudflare,HTTP/3]
+http://autoconfig.nu.fi [301] [https://autoconfig.nu.fi/] [167] [301 Moved Permanently] [cloudflare] [172.67.74.246] [cloudflare] [30.567756ms] [Cloudflare,HTTP/2]
