@@ -1,0 +1,4 @@
+https://forum.cakewallet.com [301] [https://docs.cakewallet.com/] [167] [301 Moved Permanently] [cloudflare] [104.26.13.103] [cloudflare] [61.382418ms] [Cloudflare]
+https://sdk-doc.breez.technology [301] [https://sdk-doc-spark.breez.technology/] [0] [Caddy] [35.205.151.54] [283.976554ms] [Caddy,HTTP/3]
+https://www.cakewallet.com [301] [https://cakewallet.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.68.49] [cloudflare] [1.076439538s] [Cloudflare]
+https://www.breez.technology [301] [https://breez.technology/] [0] [Caddy] [94.23.68.139] [5.386851281s] [Caddy,HTTP/3]
