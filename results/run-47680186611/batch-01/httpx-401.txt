@@ -1,0 +1,2 @@
+https://research.carbon.inc [401] [] [0] [Caddy] [46.224.115.174] [321.357807ms] [Basic,Caddy,HSTS,HTTP/3]
+https://tester.carbon.inc [401] [] [36] [] [46.224.115.174] [320.248422ms] [HSTS,HTTP/3]
