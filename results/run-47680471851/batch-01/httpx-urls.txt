@@ -1,0 +1,14 @@
+https://api.dogeparty.net
+https://crashhub.electroncash.org
+https://dogeparty.net
+https://download.electrum-ltc.org
+https://electroncash.org
+https://electrum-ltc.org
+https://forums.dogeparty.net
+https://foundry.electrum-ltc.org
+https://headers.electrum-ltc.org
+https://status.dogeparty.net
+https://wallet.dogeparty.net
+https://www.dogeparty.net
+https://www.electroncash.org
+https://www.electrum-ltc.org
