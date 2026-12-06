@@ -1,0 +1,1 @@
+https://whitepaper.monday.trade [403] [] [111] [AmazonS3] [3.170.42.26] [cloudfront] [727.274548ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]

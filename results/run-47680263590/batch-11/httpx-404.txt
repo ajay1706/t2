@@ -1,0 +1,4 @@
+https://api.monday.trade [404] [] [0] [awselb/2.0] [3.171.85.19] [cloudfront] [91.648506ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services,HTTP/3]
+https://staging.mu.exchange [404] [] [107] [Vercel] [66.33.60.193] [93.269786ms] [HSTS,Vercel]
+https://mainnet-api.monday.trade [404] [] [0] [awselb/2.0] [18.67.76.96] [cloudfront] [124.75074ms] [Amazon CloudFront,Amazon ELB,Amazon Web Services,HTTP/3]
+https://api.myx.finance [404] [] [19] [cloudflare] [104.26.9.70] [cloudflare] [537.834254ms] [Cloudflare]
