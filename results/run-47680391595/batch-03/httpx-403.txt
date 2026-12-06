@@ -1,0 +1,2 @@
+https://fs.defiway.com [403] [] [249] [cloudflare] [172.67.73.48] [cloudflare] [272.215803ms] [Amazon Web Services,Cloudflare,Cloudflare Bot Management,HSTS]
+https://support.decaf.so [403] [] [17] [cloudflare] [104.21.18.251] [cloudflare] [104.648015ms] [Cloudflare,HTTP/3]
