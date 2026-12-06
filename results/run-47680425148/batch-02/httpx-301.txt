@@ -1,0 +1,2 @@
+https://swap.xbull.app [301] [https://swap.xbull.io/] [0] [cloudflare] [172.66.0.96] [cloudflare] [234.046918ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://www.xportal.com [301] [https://xportal.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [254.109429ms] [Cloudflare,HSTS,HTTP/3]
