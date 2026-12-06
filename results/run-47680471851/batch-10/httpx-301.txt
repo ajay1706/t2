@@ -1,0 +1,1 @@
+https://mail.mycelium.com [301] [https://csc.magentabusiness.at/] [239] [301 Moved Permanently] [Apache/2.4.37 (AlmaLinux)] [80.109.253.237] [1.264420057s] [AlmaLinux,Apache HTTP Server:2.4.37]
