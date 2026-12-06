@@ -1,0 +1,1 @@
+https://www.morsemoney.com [301] [https://morsemoney.com/] [15] [Vercel] [216.150.16.193] [144.554858ms] [HSTS,Vercel]
