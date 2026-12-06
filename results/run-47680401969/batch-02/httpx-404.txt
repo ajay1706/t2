@@ -1,0 +1,1 @@
+https://api.mahawallet.xyz [404] [] [139] [Error] [nginx/1.28.3 (Ubuntu)] [38.49.213.174] [245.565624ms] [HSTS,Nginx:1.28.3,Ubuntu]
