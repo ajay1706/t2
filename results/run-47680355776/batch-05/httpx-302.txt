@@ -1,0 +1,1 @@
+https://support.gate.com [302] [https://support.gate.com/hc] [0] [cloudflare] [216.198.53.6] [2.29172105s] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
