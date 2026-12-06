@@ -1,0 +1,3 @@
+https://dev.ondoperps.xyz [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdev.ondoperps.xyz%2F&nonce=60b47473aa323124db8607d0638d261c5143599a232ae4c78ec1b353adb5cb22] [263] [Vercel] [64.239.123.129] [264.212307ms] [HSTS,Vercel]
+https://app.xox.exchange [302] [https://app.xox.exchange/en/futures/trade/btc_usdt] [154] [302 Found] [nginx/1.24.0 (Ubuntu)] [13.230.224.99] [375.884474ms] [Nginx:1.24.0,Ubuntu]
+https://auth.ondoperps.xyz [302] [https://ondoperps.xyz/] [44] [cloudflare] [172.64.153.26] [cloudflare] [405.318821ms] [Auth0,Cloudflare,HSTS,HTTP/3]
