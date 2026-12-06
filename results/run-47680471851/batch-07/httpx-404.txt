@@ -1,0 +1,5 @@
+https://faucet.regtest.macadamia.cash [404] [] [22] [uvicorn] [178.104.32.64] [519.992115ms] [HTTP/3,Python,Uvicorn]
+https://mint.macadamia.cash [404] [] [0] [nginx/1.18.0 (Ubuntu)] [178.104.32.64] [520.879624ms] [HTTP/3,Nginx:1.18.0,Ubuntu]
+https://btc-faucet.regtest.macadamia.cash [404] [] [22] [uvicorn] [178.104.32.64] [599.241329ms] [HTTP/3,Python,Uvicorn]
+https://nutroot.fake.macadamia.cash [404] [] [0] [] [178.104.32.64] [610.956819ms] [HTTP/3]
+https://store.lifpay.me [404] [] [107] [Vercel] [216.150.16.193] [313.888891ms] [HSTS,Vercel]

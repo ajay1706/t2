@@ -1,0 +1,5 @@
+https://lifpay.me [301] [https://lifpay.store/] [178] [301 Moved Permanently] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [749.731999ms] [Nginx:1.18.0,Ubuntu]
+https://www.litecoin.org [301] [https://litecoin.org] [167] [301 Moved Permanently] [cloudflare] [104.26.14.119] [cloudflare] [98.076797ms] [Cloudflare]
+https://www.lifpay.me [301] [https://lifpay.store/] [178] [301 Moved Permanently] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [702.557907ms] [Nginx:1.18.0,Ubuntu]
+http://serv.lifpay.me [301] [https://serv.lifpay.me/] [178] [301 Moved Permanently] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [449.325627ms] [Nginx:1.18.0,Ubuntu]
+http://test-ln.lifpay.me [301] [https://test-lndhub.lifpay.me] [178] [301 Moved Permanently] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [451.929257ms] [Nginx:1.18.0,Ubuntu]

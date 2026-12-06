@@ -1,0 +1,4 @@
+http://auditor.regtest.macadamia.cash [308] [https://auditor.regtest.macadamia.cash/] [0] [Caddy] [178.104.32.64] [184.375291ms] [Caddy]
+http://mint.custom-unit.regtest.macadamia.cash [308] [https://mint.custom-unit.regtest.macadamia.cash/] [0] [Caddy] [178.104.32.64] [181.16512ms] [Caddy]
+https://www.macadamia.cash [308] [https://macadamia.cash/] [15] [Vercel] [66.33.60.66] [224.831079ms] [HSTS,Vercel]
+http://management.custom-unit.regtest.macadamia.cash [308] [https://management.custom-unit.regtest.macadamia.cash/] [0] [Caddy] [178.104.32.64] [181.963393ms] [Caddy]

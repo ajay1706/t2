@@ -1,0 +1,5 @@
+https://ln1.lifpay.me [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [699.069097ms] [Nginx:1.18.0,Ubuntu]
+https://mainnet.lifpay.me [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [731.011239ms] [Nginx:1.18.0,Ubuntu]
+https://mint.custom.macadamia.cash [502] [] [0] [Caddy] [178.104.32.64] [747.919547ms] [Caddy,HTTP/3]
+https://relay.lifpay.me [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [740.280601ms] [Nginx:1.18.0,Ubuntu]
+https://testnet.lifpay.me [502] [] [568] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [43.156.23.117] [710.094659ms] [Nginx:1.18.0,Ubuntu]
