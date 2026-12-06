@@ -1,0 +1,2 @@
+https://link.tria.so [301] [https://app.tria.so] [54] [nginx] [67.199.248.12] [122.243437ms] [HSTS,HTTP/3,Nginx]
+https://links.tria.so [301] [https://app.tria.so/] [0] [cloudflare] [172.67.184.211] [cloudflare] [141.569236ms] [Cloudflare,HTTP/3]
