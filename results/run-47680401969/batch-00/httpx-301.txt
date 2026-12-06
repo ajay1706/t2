@@ -1,0 +1,2 @@
+https://dl.klipwallet.com [404] [] [301] [AmazonS3] [18.160.102.10] [cloudfront] [927.425292ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://kaiawallet.io [301] [https://www.kaiawallet.io/] [162] [301 Moved Permanently] [nginx] [147.92.241.214] [1.26040967s] [Nginx]
