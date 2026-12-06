@@ -1,0 +1,3 @@
+https://nimiq.com [301] [https://www.nimiq.com/] [162] [301 Moved Permanently] [nginx] [54.39.52.205] [132.739773ms] [HSTS,Nginx]
+http://electrum.nimiq.com [301] [https://www.nimiq.com] [162] [301 Moved Permanently] [nginx] [34.152.1.58] [56.801146ms] [Nginx]
+https://safe.nimiq.com [301] [https://wallet.nimiq.com] [162] [301 Moved Permanently] [nginx] [54.39.52.205] [126.698143ms] [Nginx]

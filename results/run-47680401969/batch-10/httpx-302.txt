@@ -1,0 +1,2 @@
+https://migration.nimiq.com [302] [https://migration.nimiq.network/] [47] [cloudflare] [172.66.47.7] [cloudflare] [273.669886ms] [Cloudflare,HTTP/3]
+https://prestaking.nimiq.com [302] [https://migration.nimiq.network/] [47] [cloudflare] [172.66.46.253] [cloudflare] [231.100908ms] [Cloudflare,HTTP/3]

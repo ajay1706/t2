@@ -1,0 +1,3 @@
+https://aurora.seed.nimiq.com [502] [] [107] [] [149.56.19.43] [155.48694ms]
+https://nebula.seed.nimiq.com [502] [] [107] [] [147.135.253.210] [384.526797ms]
+https://quasar.seed.nimiq.com [502] [] [107] [] [65.21.73.163] [494.834143ms]

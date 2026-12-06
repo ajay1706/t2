@@ -1,0 +1,3 @@
+https://autodiscover.nimiq.com [404] [] [0] [nginx] [178.251.229.112] [392.957541ms] [Nginx]
+https://autoconfig.nimiq.com [404] [] [0] [nginx] [178.251.229.112] [447.860558ms] [Nginx]
+https://electrumx.nimiq.com [404] [] [9] [Caddy] [2.29.244.181] [825.690466ms] [Caddy,HTTP/3]
