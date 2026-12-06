@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 18:00:55 UTC 2026
+[+] Run ID: 47680355776
+[+] Batch name: batch-06
+[+] Batch targets:
+getclave.com
+guarda.com
+holdstation.com
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 18:02:27 UTC 2026
+[+] HTTPX input count: 176
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 18:02:36 UTC 2026
+[+] httpx line count: 87
+[+] Batch completed: Sun Dec  6 18:02:36 UTC 2026
