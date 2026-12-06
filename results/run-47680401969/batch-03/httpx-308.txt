@@ -1,0 +1,2 @@
+http://app.mandla.money [308] [https://app.mandla.money/] [0] [Caddy] [146.190.138.126] [99.004789ms] [Caddy]
+https://metalpay.com [308] [https://www.metalpay.com/] [61] [Framer/44d49c4] [31.43.161.6] [164.140551ms] [Framer Sites,HSTS,HTTP/3,React]
