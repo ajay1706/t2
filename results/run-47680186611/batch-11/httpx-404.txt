@@ -1,0 +1,2 @@
+https://assets.synthetix.io [404] [] [79] [Vercel] [216.150.16.1] [65.897312ms] [HSTS,Vercel]
+https://papi.synthetix.io [404] [] [24] [] [13.230.99.122] [600.222443ms]
