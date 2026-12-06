@@ -1,0 +1,4 @@
+https://app.gmx.io [302] [/trade] [21] [cloudflare] [172.66.159.224] [cloudflare] [107.732012ms] [Cloudflare,hCaptcha]
+https://gatedex.com [302] [https://www.gatedex.com/] [0] [TencentEdgeOne] [43.152.182.46] [565.923504ms] [EdgeOne]
+https://help.grvt.io [302] [https://help.grvt.io/en/] [0] [cloudflare] [104.18.37.238] [cloudflare] [372.980647ms] [Cloudflare,Cloudflare Bot Management,HSTS]
+https://help.gatedex.com [302] [https://help.gatedex.com/en/] [0] [nginx] [43.152.182.46] [587.19032ms] [Nginx]

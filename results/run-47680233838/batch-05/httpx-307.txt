@@ -1,0 +1,2 @@
+https://testnet.grvt.io [307] [/exchange/perpetual] [19] [cloudflare] [104.20.24.100] [cloudflare] [405.980164ms] [Cloudflare]
+https://www.gatedex.com [307] [https://www.gatedex.com/prediction] [34] [cloudflare] [104.18.6.169] [cloudflare] [627.883774ms] [Cloudflare,Cloudflare Bot Management,HSTS]
