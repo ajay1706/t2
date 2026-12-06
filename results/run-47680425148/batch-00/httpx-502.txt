@@ -1,0 +1,1 @@
+https://airdrop-service.vly.money [502] [] [166] [502 Bad Gateway] [nginx/1.18.0 (Ubuntu)] [35.86.110.29] [121.386679ms] [Nginx:1.18.0,Ubuntu]
