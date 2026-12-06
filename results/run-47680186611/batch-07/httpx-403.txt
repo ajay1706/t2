@@ -1,0 +1,6 @@
+https://edge.api.nightly.paradex.trade [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [13.35.78.123] [cloudfront] [299.097968ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://api.nightly.paradex.trade [403] [] [520] [403 Forbidden] [awselb/2.0] [75.2.90.153] [457.364981ms] [Amazon ELB,Amazon Web Services]
+https://api.testnet.paradex.trade [403] [] [118] [403 Forbidden] [awselb/2.0] [76.223.50.199] [467.275476ms] [Amazon ELB,Amazon Web Services]
+https://api.prod.paradex.trade [403] [] [118] [403 Forbidden] [awselb/2.0] [52.223.12.40] [467.292533ms] [Amazon ELB,Amazon Web Services]
+https://mta-sts.paradex.trade [403] [] [243] [AmazonS3] [13.227.65.49] [cloudfront] [502.592831ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://testnet.paradex.trade [403] [] [111] [AmazonS3] [18.154.227.9] [cloudfront] [777.237113ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HSTS,HTTP/3]
