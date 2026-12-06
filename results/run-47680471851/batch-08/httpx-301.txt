@@ -1,0 +1,2 @@
+https://ippon.minibits.cash [301] [https://ippon.minibits.cash/v1/] [169] [301 Moved Permanently] [nginx/1.30.7] [195.201.20.134] [696.724694ms] [Nginx:1.30.7]
+https://www.minibits.cash [301] [https://minibits.cash/] [169] [301 Moved Permanently] [nginx/1.30.7] [195.201.20.134] [671.560479ms] [Nginx:1.30.7]
