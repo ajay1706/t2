@@ -1,0 +1,3 @@
+https://abex.fi [307] [/en-gb] [0] [] [5.83.210.1] [186.209873ms] [HSTS,HTTP/3]
+https://www.01.xyz [307] [https://01.xyz/] [15] [Vercel] [66.33.60.34] [471.758697ms] [HSTS,Vercel]
+https://app.afx.xyz [307] [https://afx.xyz/] [307136] [AFX | Sovereign L1 & Professional Decentralized Derivatives] [] [143.204.1.61] [cloudfront] [534.971961ms] [Amazon CloudFront,Amazon Web Services,HTTP/3,Next.js,Node.js,React,Webpack]

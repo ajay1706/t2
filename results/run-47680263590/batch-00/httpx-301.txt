@@ -1,0 +1,2 @@
+https://www.abex.fi [301] [https://abex.fi/] [0] [] [5.83.210.1] [222.981095ms] [HSTS,HTTP/3]
+https://afx.xyz [301] [https://www.afx.xyz:443/] [134] [301 Moved Permanently] [awselb/2.0] [54.150.16.251] [366.576731ms] [Amazon ELB,Amazon Web Services]

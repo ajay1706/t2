@@ -1,0 +1,3 @@
+https://api.afx.xyz [404] [] [0] [] [3.169.173.68] [cloudfront] [333.302798ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://api10.afx.xyz [404] [] [0] [] [3.163.158.123] [cloudfront] [386.208206ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://api.01.xyz [404] [] [107] [Vercel] [76.76.21.22] [486.95324ms] [HSTS,Vercel]

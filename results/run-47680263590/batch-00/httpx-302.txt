@@ -1,0 +1,1 @@
+http://autodiscover.afx.xyz [302] [https://autodiscover-service.mail.us-east-1.awsapps.com:443/] [110] [302 Found] [awselb/2.0] [107.23.117.212] [112.158088ms] [Amazon ELB,Amazon Web Services]
