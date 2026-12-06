@@ -1,0 +1,8 @@
+https://www.casa.io [301] [https://casa.io/] [0] [CloudFront] [143.204.160.109] [cloudfront] [88.559142ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://support.casa.io [301] [https://support.casa.io/knowledge] [0] [cloudflare] [199.60.103.225] [128.38378ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://mail.casa.io [301] [https://privateemail.com/] [0] [cloudflare] [172.67.73.164] [cloudflare] [142.115234ms] [Cloudflare]
+https://autodiscover.casa.io [301] [https://privateemail.com/] [0] [cloudflare] [104.26.1.201] [cloudflare] [153.660127ms] [Cloudflare]
+https://www.cashonize.com [301] [https://cashonize.com/] [37] [Netlify] [52.52.192.191] [158.829195ms] [HSTS,Netlify]
+https://autoconfig.casa.io [301] [https://privateemail.com/] [0] [cloudflare] [104.26.1.201] [cloudflare] [173.655717ms] [Cloudflare]
+https://learn.casa.io [301] [https://casa.io/] [0] [cloudflare] [199.60.103.31] [217.25889ms] [Cloudflare,Cloudflare Bot Management,HSTS,HTTP/3]
+https://docs.cashtab.com [301] [https://cashtab.com] [169] [301 Moved Permanently] [nginx/1.31.1] [51.210.180.194] [666.463239ms] [Nginx:1.31.1]
