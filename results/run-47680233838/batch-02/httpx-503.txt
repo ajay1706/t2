@@ -1,0 +1,3 @@
+https://hyprelay.mainnet.bullet.xyz [503] [] [20] [cloudflare] [104.26.9.211] [cloudflare] [713.359558ms] [Cloudflare]
+https://hyprelay.testnet.bullet.xyz [503] [] [20] [cloudflare] [104.26.9.211] [cloudflare] [708.905359ms] [Cloudflare]
+https://pyth-cache.bullet.xyz [503] [] [61] [cloudflare] [104.26.9.211] [cloudflare] [251.527735ms] [Cloudflare]
