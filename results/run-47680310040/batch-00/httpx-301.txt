@@ -1,0 +1,4 @@
+https://autoconfig.pikaprotocol.com [301] [https://privateemail.com/] [0] [BigIP] [198.54.122.136] [271.464035ms] [F5 BigIP,HSTS]
+https://mail.pikaprotocol.com [301] [https://privateemail.com/] [0] [BigIP] [198.54.122.136] [301.18057ms] [F5 BigIP,HSTS]
+https://pikaprotocol.com [301] [https://www.pikaprotocol.com/] [64] [cloudflare] [216.24.57.1] [359.472319ms] [Cloudflare,HTTP/3]
+https://www.perennial.finance [301] [https://perennial.finance/] [167] [301 Moved Permanently] [cloudflare] [172.67.213.81] [cloudflare] [64.194088ms] [Cloudflare,HTTP/3]
