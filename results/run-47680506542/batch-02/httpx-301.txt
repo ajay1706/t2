@@ -1,0 +1,2 @@
+https://coolwallet.io [301] [https://www.coolwallet.io/] [0] [cloudflare] [23.227.38.65] [166.916954ms] [Cloudflare,HSTS,HTTP/3,Shopify]
+https://www.coldcard.com [301] [https://coldcard.com/] [529] [301 Moved Permanently] [cloudflare] [104.21.55.60] [cloudflare] [554.702613ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
