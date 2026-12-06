@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 17:45:14 UTC 2026
+[+] Run ID: 47680380307
+[+] Batch name: batch-03
+[+] Batch targets:
+askardex.com
+askloyal.com
+aur.us
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 17:46:45 UTC 2026
+[+] HTTPX input count: 72
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 17:47:06 UTC 2026
+[+] httpx line count: 61
+[+] Batch completed: Sun Dec  6 17:47:06 UTC 2026

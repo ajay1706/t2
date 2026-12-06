@@ -1,0 +1,2 @@
+https://mainnet.askardex.com [503] [] [2251] [AskarDex] [nginx/1.18.0 (Ubuntu)] [45.85.249.20] [506.03652ms] [Nginx:1.18.0,Ubuntu]
+https://askardex.com [503] [] [7988] [AskarDex · Scheduled Maintenance] [cloudflare] [104.21.65.188] [cloudflare] [708.278648ms] [Cloudflare,HSTS,HTTP/3]
