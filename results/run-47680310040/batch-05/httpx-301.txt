@@ -1,0 +1,2 @@
+https://sudo.finance [301] [https://www.sudo.finance/] [166] [301 Moved Permanently] [] [75.2.70.75] [185.985977ms] [HSTS]
+https://www.sudo.finance [301] [https://sudofinance.xyz/] [166] [301 Moved Permanently] [cloudflare] [44.229.220.222] [304.732858ms] [Cloudflare,HSTS,HTTP/3]
