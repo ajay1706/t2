@@ -1,0 +1,3 @@
+https://blog.solanamobile.com [301] [https://solanamobile.com/blog/] [0] [CloudFront] [18.160.10.48] [cloudfront] [36.305324ms] [Amazon CloudFront,Amazon Web Services]
+https://www.sologenic.org [301] [https://sologenic.org/] [534] [301 Moved Permanently] [cloudflare] [172.67.202.89] [cloudflare] [40.535976ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://templates.solanamobile.com [301] [/templates] [15] [Vercel] [64.239.109.1] [187.259331ms] [HSTS,Vercel]
