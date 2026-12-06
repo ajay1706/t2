@@ -1,0 +1,5 @@
+https://www.airgap.it [301] [https://airgap.it/] [534] [301 Moved Permanently] [cloudflare] [172.67.135.220] [cloudflare] [81.533388ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://shop.bc-vault.com [301] [https://bc-vault.com/shop/] [342] [301 Moved Permanently] [nginx] [144.76.40.99] [2.565097687s] [Nginx,Plesk]
+https://www.bc-vault.com [301] [https://bc-vault.com/] [0] [nginx] [144.76.40.99] [2.9560387s] [HSTS,Nginx,PHP:8.3.37]
+http://autodiscover.airgap.it [301] [https://autodiscover.airgap.it/] [0] [Microsoft-HTTPAPI/2.0] [40.99.229.232] [2.574008ms] [Microsoft HTTPAPI:2.0]
+http://old.bc-vault.com [301] [https://old.bc-vault.com/] [162] [301 Moved Permanently] [nginx] [144.76.40.99] [2.584122705s] [Nginx]
