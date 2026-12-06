@@ -1,0 +1,6 @@
+https://aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [cloudflare] [172.67.72.75] [cloudflare] [126.284346ms] [Cloudflare,HSTS]
+https://docs.aevo.xyz [307] [https://www.aevo.xyz/docs/] [15] [cloudflare] [104.18.40.47] [cloudflare] [128.262314ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://learn.bluefin.io [307] [https://learn.bluefin.io/bluefin/] [15] [cloudflare] [104.18.40.47] [cloudflare] [103.986942ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+http://server-18.aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [nginx/1.31.9] [57.129.36.239] [207.560138ms] [HSTS,Nginx:1.31.9]
+https://testnet.aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [cloudflare] [172.67.72.75] [cloudflare] [232.728116ms] [Cloudflare]
+https://www.aftermath.finance [307] [/perpetuals/BTC-USDC] [20] [cloudflare] [104.26.7.96] [cloudflare] [217.826783ms] [Cloudflare,HSTS]
