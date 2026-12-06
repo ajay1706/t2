@@ -1,0 +1,6 @@
+https://support.bitkey.world [302] [https://support.bitkey.world/hc] [0] [cloudflare] [216.198.53.11] [471.027925ms] [Cloudflare,Cloudflare Bot Management,Envoy,HSTS,Zendesk]
+https://contact.bitbox.swiss [302] [/en/contact/] [0] [cloudflare] [172.67.68.208] [cloudflare] [689.235004ms] [Cloudflare,HSTS,HTTP/3]
+https://btcpay.bitbox.swiss [302] [https://btcpay.bitbox.swiss/login?ReturnUrl=%2F] [0] [cloudflare] [104.26.1.40] [cloudflare] [688.969442ms] [Cloudflare,HSTS,HTTP/3]
+https://blog.bitbox.swiss [302] [/en/] [0] [cloudflare] [172.67.68.208] [cloudflare] [729.200575ms] [Cloudflare,HSTS,HTTP/3]
+https://go.bitbox.swiss [302] [/login] [28] [cloudflare] [104.26.0.40] [cloudflare] [835.202223ms] [Cloudflare,HSTS,HTTP/3]
+https://shop.bitbox.swiss [302] [/en/] [0] [cloudflare] [104.26.1.40] [cloudflare] [910.04242ms] [Cloudflare,HSTS,HTTP/3]
