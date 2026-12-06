@@ -1,0 +1,4 @@
+https://backup.squads.so [301] [https://docs.squads.so/main/additional-resources/what-if-the-squads-app-goes-down/] [0] [AmazonS3] [18.160.46.73] [cloudfront] [69.879784ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://devnet.squads.so [301] [https://squads.xyz/] [0] [CloudFront] [13.227.65.85] [cloudfront] [104.594063ms] [Amazon CloudFront,Amazon Web Services]
+https://testnet.squads.so [301] [https://squads.xyz/] [0] [CloudFront] [13.227.65.78] [cloudfront] [263.492673ms] [Amazon CloudFront,Amazon Web Services]
+https://www.spydex.net [301] [https://spydex.net/] [17] [cloudflare] [104.21.61.127] [cloudflare] [374.832871ms] [Cloudflare,HTTP/3]

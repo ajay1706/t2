@@ -1,0 +1,6 @@
+https://new-app.squads.so [307] [https://app.squads.xyz/] [15] [Vercel] [64.239.123.1] [47.292068ms] [HSTS,Vercel]
+https://admin.starkey.app [307] [/admin] [6270] [StarKey Wallet] [cloudflare] [172.66.0.96] [cloudflare] [68.369451ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://api.starkey.app [307] [/admin] [6270] [StarKey Wallet] [cloudflare] [172.66.0.96] [cloudflare] [70.900351ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
+https://documentation.squads.so [307] [https://docs.squads.so/main/] [15] [cloudflare] [172.64.147.209] [cloudflare] [107.460392ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://docs.squads.so [307] [https://docs.squads.so/main/] [15] [cloudflare] [172.64.147.209] [cloudflare] [169.976112ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://storage.spydex.net [307] [http://storage.spydex.net:9001] [66] [cloudflare] [104.21.61.127] [cloudflare] [411.631941ms] [Amazon Web Services,Cloudflare,HSTS,HTTP/3]

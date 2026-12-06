@@ -1,0 +1,5 @@
+https://squads.so [308] [https://squads.xyz/] [55] [Framer/44d49c4] [52.223.52.2] [39.768296ms] [Framer Sites,HSTS,HTTP/3,React]
+https://developers.squads.so [308] [/welcome] [0] [Vercel] [76.76.21.142] [200.821645ms] [Cloudflare,HSTS,Vercel]
+https://www.squads.so [308] [https://squads.so/] [54] [Framer/44d49c4] [31.43.161.6] [42.276113ms] [Framer Sites,HSTS,HTTP/3,React]
+https://www.starkey.app [308] [https://starkey.app/] [15] [Vercel] [66.33.60.66] [173.288815ms] [HSTS,Vercel]
+https://new-docs.squads.so [308] [/introduction] [0] [cloudflare] [162.159.143.13] [cloudflare] [825.141526ms] [Cloudflare,HSTS,HTTP/3,Vercel]
