@@ -1,0 +1,2 @@
+https://help.multiversx.com [302] [https://help.multiversx.com/en/] [0] [nginx] [13.227.87.69] [cloudfront] [258.552782ms] [Amazon CloudFront,Amazon Web Services,Nginx]
+https://mycactus.com [302] [https://www.mycactus.com/] [145] [302 Found] [cloudflare] [104.18.9.230] [cloudflare] [1.03598801s] [Amazon ALB,Amazon Web Services,Cloudflare,Cloudflare Bot Management,HSTS]

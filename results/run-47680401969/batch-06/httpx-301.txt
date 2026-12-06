@@ -1,0 +1,8 @@
+https://internal-explorer.multiversx.com [301] [https://testnet.internal-explorer.multiversx.com/] [0] [AmazonS3] [13.225.47.66] [cloudfront] [215.988475ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://guardians.multiversx.com [301] [https://multiversx.com/individuals/on-chain-2fa] [0] [CloudFront] [13.227.87.115] [cloudfront] [443.738354ms] [Amazon CloudFront,Amazon Web Services]
+https://internal-wallet.multiversx.com [301] [https://testnet.internal-wallet.multiversx.com/] [0] [AmazonS3] [99.84.203.73] [cloudfront] [241.920015ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://www.blog.mycactus.com [301] [https://blog.mycactus.com/] [162] [301 Moved Permanently] [nginx] [192.0.78.201] [145.4505ms] [HSTS,Nginx]
+https://www.multiversx.com [301] [https://multiversx.com/] [527] [301 Moved Permanently] [cloudflare] [172.66.160.71] [cloudflare] [218.700032ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://www.mxi.finance [301] [https://mxi.finance/] [35] [Netlify] [98.84.224.111] [285.436389ms] [HSTS,Netlify]
+http://pre.mycactus.com [301] [https://pre.mycactus.com:443/] [134] [301 Moved Permanently] [awselb/2.0] [15.197.150.101] [422.885543ms] [Amazon ELB,Amazon Web Services]
+http://whitebox-poc.multiversx.com [301] [https://whitebox-poc.multiversx.com/] [528] [301 Moved Permanently] [cloudflare] [172.66.160.71] [cloudflare] [22.678849ms] [Cloudflare,Cloudflare Browser Insights]
