@@ -1,0 +1,7 @@
+https://faucet.canary.enjin.io [301] [https://docs.enjin.io/getting-started/using-the-enjin-platform#canary-faucet] [167] [301 Moved Permanently] [cloudflare] [104.17.16.193] [cloudflare] [60.442686ms] [Cloudflare,HTTP/3]
+https://mail.enjin.io [301] [https://mail.google.com/a/enjin.io] [528] [301 Moved Permanently] [cloudflare] [104.17.15.193] [cloudflare] [109.559123ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
+https://maven.emerald.cash [301] [https://us-maven.pkg.dev/emeraldpay-prod/maven/] [0] [cloudflare] [172.66.174.233] [cloudflare] [113.922092ms] [Cloudflare,HTTP/3]
+https://status.enjin.io [301] [https://www.enjinstatus.com] [528] [301 Moved Permanently] [cloudflare] [104.17.16.193] [cloudflare] [102.715578ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
+https://www.enjin.io [301] [https://enjin.io/] [528] [301 Moved Permanently] [cloudflare] [104.17.15.193] [cloudflare] [3.085447475s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HTTP/3]
+http://reports.eldorado.io [301] [https://reports.eldorado.io/] [534] [301 Moved Permanently] [cloudflare] [172.67.155.217] [cloudflare] [33.595227ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.eldorado.io [301] [https://eldorado.io/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [5.200973984s] [Cloudflare,HSTS,HTTP/3]
