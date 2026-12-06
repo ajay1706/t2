@@ -1,0 +1,5 @@
+https://fstream.asterdex.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [3.161.193.25] [cloudfront] [23.861363ms] [Amazon CloudFront,Amazon Web Services]
+https://fapi.asterdex.com [403] [] [6892] [] [54.230.253.20] [cloudfront] [191.556857ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://download.asterdex.com [403] [] [111] [AmazonS3] [18.160.78.124] [cloudfront] [578.324653ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://static.asterdex.com [403] [] [111] [AmazonS3] [3.171.171.13] [cloudfront] [507.478962ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://feapi.asterdex.com [403] [] [146] [403 Forbidden] [] [3.171.171.76] [cloudfront] [687.844176ms] [Amazon CloudFront,Amazon Web Services,HSTS]

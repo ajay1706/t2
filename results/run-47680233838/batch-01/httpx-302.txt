@@ -1,0 +1,6 @@
+https://azverse.xyz [302] [https://www.azverse.xyz/] [0] [CloudFront] [18.160.71.13] [cloudfront] [93.231813ms] [Amazon CloudFront,Amazon Web Services]
+https://azx.azverse.xyz [302] [/en] [0] [CloudFront] [18.165.116.113] [cloudfront] [128.529564ms] [Amazon CloudFront,Amazon Web Services]
+https://go.arcus.xyz [302] [https://arcus.xyz] [0] [] [52.202.252.84] [166.659728ms] [HSTS]
+https://email.azverse.xyz [302] [https://email.secureserver.net:443/auth] [110] [302 Found] [awselb/2.0] [76.223.17.250] [274.976972ms] [Amazon ELB,Amazon Web Services]
+https://asterdex.com [302] [https://www.asterdex.com/] [138] [302 Found] [] [54.230.253.47] [cloudfront] [631.629781ms] [Amazon CloudFront,Amazon Web Services,HSTS]
+https://docs.asterdex.com [302] [https://docs.asterdexcorp.com/] [138] [302 Found] [] [54.230.253.47] [cloudfront] [634.321683ms] [Amazon CloudFront,Amazon Web Services,HSTS]

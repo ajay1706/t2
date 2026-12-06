@@ -1,0 +1,2 @@
+https://app.azverse.xyz [301] [https://azx.azverse.xyz/] [0] [CloudFront] [18.165.116.113] [cloudfront] [52.706367ms] [Amazon CloudFront,Amazon Web Services]
+http://autodiscover.azverse.xyz [301] [https://autodiscover.azverse.xyz/] [0] [Microsoft-HTTPAPI/2.0] [52.96.165.56] [23.111ms] [Microsoft HTTPAPI:2.0]
