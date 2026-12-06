@@ -1,0 +1,14 @@
+[+] Batch started: Sun Dec  6 17:48:47 UTC 2026
+[+] Run ID: 47680401969
+[+] Batch name: batch-01
+[+] Batch targets:
+kolo.xyz
+kukai.app
+lodewallet.io
+[+] Running subfinder...
+[+] Subfinder completed: Sun Dec  6 17:50:29 UTC 2026
+[+] HTTPX input count: 114
+[+] Running httpx...
+[+] httpx completed: Sun Dec  6 17:50:40 UTC 2026
+[+] httpx line count: 33
+[+] Batch completed: Sun Dec  6 17:50:40 UTC 2026
