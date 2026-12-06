@@ -1,0 +1,2 @@
+https://www.begin.is [301] [https://begin.is/] [32] [Netlify] [98.84.224.111] [86.508469ms] [HSTS,Netlify]
+http://begin.is [301] [https://begin.is/] [32] [Netlify] [99.83.231.61] [15.40344ms] [Netlify]
