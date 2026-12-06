@@ -1,0 +1,6 @@
+https://flipstarter2.paytaca.com [308] [https://flipstarter2.paytaca.com/] [0] [cloudflare] [172.67.147.183] [cloudflare] [439.136139ms] [Cloudflare,HTTP/3]
+https://flipstarter.paytaca.com [308] [https://flipstarter.paytaca.com/] [0] [cloudflare] [172.67.147.183] [cloudflare] [493.834533ms] [Cloudflare,HTTP/3]
+https://teststore.paytaca.com [308] [https://teststore.paytaca.com/] [0] [cloudflare] [172.67.147.183] [cloudflare] [434.275773ms] [Cloudflare,HTTP/3]
+https://vendo-tracker.paytaca.com [308] [https://vendo-tracker.paytaca.com/] [0] [cloudflare] [104.21.28.219] [cloudflare] [439.167335ms] [Cloudflare,HTTP/3]
+https://www.developer.nunchuk.io [308] [https://developer.nunchuk.io/] [15] [Vercel] [66.33.60.66] [191.95452ms] [HSTS,Vercel]
+https://www.nunchuk.io [308] [https://nunchuk.io/] [15] [cloudflare] [104.26.15.66] [cloudflare] [209.893352ms] [Cloudflare,HSTS,HTTP/3,Vercel]
