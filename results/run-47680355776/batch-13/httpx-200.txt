@@ -1,0 +1,2 @@
+https://cc.ownrwallet.com [200] [] [39666] [] [199.36.158.100] [240.817742ms] [Firebase,HTTP/3]
+http://affiliate.ownrwallet.com [200] [] [338] [nginx/1.10.3 (Ubuntu)] [95.168.177.214] [228.221457ms] [Nginx:1.10.3,Ubuntu]

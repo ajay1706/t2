@@ -1,0 +1,11 @@
+http://affiliate.ownrwallet.com
+http://help.affiliate.ownrwallet.com
+https://bitfinex-order.ownrwallet.com
+https://bitfinex.ownrwallet.com
+https://cc.ownrwallet.com
+https://meet.ownrwallet.com
+https://payment.ownrwallet.com
+https://privapi.ownrwallet.com
+https://pubapi.ownrwallet.com
+https://secureapi.ownrwallet.com
+https://support.ownrwallet.com
