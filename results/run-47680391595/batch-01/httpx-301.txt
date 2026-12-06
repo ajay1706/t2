@@ -1,0 +1,7 @@
+https://developers.concordium.com [301] [https://developer.concordium.software/] [534] [301 Moved Permanently] [cloudflare] [104.21.44.107] [cloudflare] [69.035168ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://ar.concordium.com [301] [https://developer.concordium.software/en/mainnet/ar] [534] [301 Moved Permanently] [cloudflare] [104.21.44.107] [cloudflare] [96.867301ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://concordium.com [301] [https://www.concordium.com/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [124.543276ms] [Cloudflare,HSTS,HTTP/3]
+http://beta.concordium.com [301] [https://beta.concordium.com/] [162] [301 Moved Permanently] [nginx] [34.202.203.47] [12.215617ms] [Nginx]
+http://demo.concordium.com [301] [https://demo.concordium.com/] [162] [301 Moved Permanently] [nginx] [18.211.166.153] [12.661668ms] [Nginx]
+https://idp.concordium.com [301] [https://developer.concordium.software/en/mainnet/idp] [534] [301 Moved Permanently] [cloudflare] [172.67.198.188] [cloudflare] [73.535303ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://mail.concordium.com [301] [https://mail.google.com/a/concordium.com] [237] [301 Moved] [ghs] [172.253.115.121] [google] [29.59846ms]

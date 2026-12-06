@@ -1,0 +1,2 @@
+https://deck.concordium.com [308] [https://www.concordium.com/] [169] [308 Permanent Redirect] [cloudflare] [104.21.44.107] [cloudflare] [69.20053ms] [Cloudflare]
+https://trillions.concordium.com [308] [https://www.concordium.com/] [169] [308 Permanent Redirect] [cloudflare] [104.21.44.107] [cloudflare] [74.077655ms] [Cloudflare]
