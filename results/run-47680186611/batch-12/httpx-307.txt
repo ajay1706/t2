@@ -1,0 +1,6 @@
+https://waterx.app [307] [/en] [15] [Vercel] [216.150.16.193] [160.717649ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
+https://www.waterx.app [307] [/en] [15] [Vercel] [216.150.16.1] [173.912145ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
+https://cn.waterx.app [307] [/en] [15] [Vercel] [216.150.16.1] [189.621722ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
+https://testnet.waterx.app [307] [/en] [15] [Vercel] [216.150.16.193] [351.186916ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
+https://demo.waterx.app [307] [/en] [15] [Vercel] [216.150.16.1] [868.567862ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
+https://gift.waterx.app [307] [/en] [15] [Vercel] [216.150.1.193] [910.419948ms] [Amazon S3,Amazon Web Services,HSTS,Vercel]
