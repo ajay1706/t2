@@ -1,0 +1,2 @@
+https://about.jojo.exchange [307] [https://about.jojo.exchange/jojo-1/] [15] [cloudflare] [172.64.147.209] [cloudflare] [454.404609ms] [Cloudflare,HSTS,HTTP/3,Vercel]
+https://docs.kperp.exchange [307] [https://docs.kperp.exchange/kperp.exchange/] [15] [cloudflare] [104.21.62.63] [cloudflare] [235.176197ms] [Cloudflare,HSTS,HTTP/3,Vercel]
