@@ -1,0 +1,5 @@
+http://account.polymarket.com [403] [] [915] [ERROR: The request could not be satisfied] [CloudFront] [18.154.206.17] [cloudfront] [16.534747ms] [Amazon CloudFront,Amazon Web Services]
+https://connect-live.polymarket.com [403] [] [919] [ERROR: The request could not be satisfied] [CloudFront] [18.238.96.92] [cloudfront] [63.681541ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://assets.perpetuals.polymarket.com [403] [] [111] [AmazonS3] [52.85.132.62] [cloudfront] [437.431174ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-clob-test.polymarket.com [403] [] [0] [CloudFront] [18.155.173.88] [cloudfront] [102.529349ms] [Amazon CloudFront,Amazon Web Services,HTTP/3]
+https://ws-subscriptions-beta-clob.polymarket.com [403] [] [1946] [ERROR: The request could not be satisfied] [cloudflare] [104.18.34.205] [cloudflare] [106.961871ms] [Amazon CloudFront,Amazon Web Services,Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]

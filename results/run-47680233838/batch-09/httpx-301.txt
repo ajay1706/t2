@@ -1,0 +1,7 @@
+https://docs.perpetuals.polymarket.com [301] [https://docs.polymarket.com/perps] [167] [301 Moved Permanently] [cloudflare] [104.18.34.205] [cloudflare] [60.114426ms] [Cloudflare,HSTS]
+https://gamma-api.polymarket.com [301] [/docs] [40] [istio-envoy] [54.239.180.10] [cloudfront] [224.0764ms] [Amazon CloudFront,Amazon Web Services,Envoy,HTTP/3]
+https://learn.polymarket.com [301] [https://docs.polymarket.com/polymarket-learn] [167] [301 Moved Permanently] [cloudflare] [104.18.34.205] [cloudflare] [65.095883ms] [Cloudflare,HSTS]
+https://legacy-docs.polymarket.com [301] [https://learn.polymarket.com] [528] [301 Moved Permanently] [cloudflare] [172.64.153.51] [cloudflare] [69.226624ms] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://gamma-cache.polymarket.com [301] [/docs] [40] [istio-envoy] [54.239.180.9] [cloudfront] [663.966859ms] [Amazon CloudFront,Amazon Web Services,Envoy,HTTP/3]
+https://status-clob.polymarket.com [301] [https://status.polymarket.com/] [167] [301 Moved Permanently] [cloudflare] [104.18.34.205] [cloudflare] [72.860159ms] [Cloudflare,HSTS]
+https://www.perpl.xyz [301] [https://perpl.xyz/] [528] [301 Moved Permanently] [cloudflare] [172.66.149.49] [cloudflare] [81.127669ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
