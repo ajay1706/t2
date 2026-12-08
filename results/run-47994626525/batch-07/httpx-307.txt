@@ -1,0 +1,2 @@
+https://legacy.thetanuts.finance [307] [/blocked] [15] [Vercel] [216.150.16.193] [98.425741ms] [HSTS,Vercel]
+https://www.thetanuts.finance [307] [https://app.thetanuts.finance/] [15] [Vercel] [216.150.16.129] [383.990589ms] [HSTS,Vercel]
