@@ -1,0 +1,2 @@
+https://borsa.cc [308] [https://www.borsa.cc/] [57] [cloudflare] [104.21.47.145] [cloudflare] [130.964722ms] [Cloudflare,HSTS,HTTP/3]
+https://www.copyhype.family [308] [https://copyhype.family/] [15] [Vercel] [64.29.17.1] [307.509972ms] [HSTS,Vercel]

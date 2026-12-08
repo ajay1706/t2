@@ -1,0 +1,3 @@
+https://ws2.borsa.cc [502] [] [552] [502 Bad Gateway] [nginx] [67.213.123.207] [341.578582ms] [Nginx]
+https://hip3.borsa.cc [502] [] [16] [cloudflare] [104.21.47.145] [cloudflare] [590.555346ms] [Cloudflare,HTTP/3]
+https://ws.borsa.cc [502] [] [568] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [68.233.33.13] [608.214297ms] [Nginx:1.24.0,Ubuntu]
