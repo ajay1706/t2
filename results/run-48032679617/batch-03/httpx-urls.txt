@@ -1,0 +1,17 @@
+http://www.wildcard.trebleswap.com
+https://api.tradegenius.com
+https://app.trebleswap.com
+https://app2.trebleswap.com
+https://demo.trebleswap.com
+https://docs.tradegenius.com
+https://dozzle.trebleswap.com
+https://grafana.trebleswap.com
+https://mail.trebleswap.com
+https://perpetuals.trebleswap.com
+https://perps.trebleswap.com
+https://tradegenius.com
+https://trebleswap.com
+https://wildcard.trebleswap.com
+https://www.tradegenius.com
+https://www.trebleswap.com
+https://www.whitepaper.tradegenius.com
