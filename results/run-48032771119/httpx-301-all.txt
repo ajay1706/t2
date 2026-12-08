@@ -1,0 +1,8 @@
+http://api.wagmi.com [301] [https://api.wagmi.com/] [178] [301 Moved Permanently] [nginx/1.18.0 (Ubuntu)] [3.70.96.168] [251.015087ms] [Nginx:1.18.0,Ubuntu]
+http://autodiscover.obsidian.finance [301] [https://autodiscover.obsidian.finance/] [0] [Microsoft-HTTPAPI/2.0] [52.96.103.24] [2.850706ms] [Microsoft HTTPAPI:2.0]
+https://cronaswap.org [301] [https://app.cronaswap.org/] [536] [301 Moved Permanently] [cloudflare] [104.21.36.83] [cloudflare] [384.397467ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://perps.libertyswap.finance [301] [https://hypermarket.libertyswap.finance:443/] [134] [301 Moved Permanently] [awselb/2.0] [52.76.129.97] [943.600796ms] [Amazon ELB,Amazon Web Services]
+https://predict.libertyswap.finance [301] [https://hypermarket.libertyswap.finance:443/] [134] [301 Moved Permanently] [awselb/2.0] [52.76.129.97] [991.325221ms] [Amazon ELB,Amazon Web Services]
+https://trisolaris.io [301] [https://www.trisolaris.io/] [529] [301 Moved Permanently] [cloudflare] [172.67.130.232] [cloudflare] [166.876373ms] [Cloudflare,Cloudflare Browser Insights,Fastly,GitHub Pages,HTTP/3,Varnish]
+https://v1-app.pulsex.com [301] [https://app.pulsex.com/] [15] [Vercel] [76.76.21.123] [311.157627ms] [HSTS,Vercel]
+https://v2-app.pulsex.com [301] [https://app.pulsex.com/] [15] [Vercel] [66.33.60.194] [241.150292ms] [HSTS,Vercel]
