@@ -1,0 +1,7 @@
+https://betanet-algorand.pact.fi [502] [] [332] [502 Server Error] [] [34.111.128.27] [200.014828ms] [HTTP/3]
+https://api.staging.pact.fi [502] [] [332] [502 Server Error] [] [34.120.33.83] [235.074669ms] [HTTP/3]
+https://api.testnet.pact.fi [502] [] [332] [502 Server Error] [] [35.244.209.53] [356.438282ms] [HTTP/3]
+https://mainnet-algorand.pact.fi [502] [] [332] [502 Server Error] [] [34.149.108.56] [297.979489ms] [HTTP/3]
+https://staging.pact.fi [502] [] [332] [502 Server Error] [] [34.120.33.83] [294.708037ms] [HTTP/3]
+https://testnet-algorand.pact.fi [502] [] [332] [502 Server Error] [] [34.120.123.0] [143.762805ms] [HTTP/3]
+https://testnet.pact.fi [502] [] [332] [502 Server Error] [] [35.244.209.53] [135.303274ms] [HTTP/3]
