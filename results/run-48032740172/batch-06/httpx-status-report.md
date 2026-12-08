@@ -1,0 +1,151 @@
+# HTTPX Status Report
+
+Generated at: Tue Dec  8 09:52:57 UTC 2026
+
+HTTPX lines: 148
+Live URLs: 148
+
+## 200
+https://closed.squadswap.com [200] [] [4430] [Site is down for maintenance] [cloudflare] [104.26.7.235] [cloudflare] [132.078571ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://bot.squadswap.com [200] [] [5082] [Squad Bot — We'll be back soon] [cloudflare] [172.67.73.12] [cloudflare] [144.498122ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://docs.squadswap.com [200] [] [373258] [Welcome to SquadSwap | SquadSwap Documents] [cloudflare] [104.18.40.47] [cloudflare] [130.408434ms] [Cloudflare,GitBook,HSTS,HTTP/3,Vercel]
+https://lending.solidlizard.finance [200] [] [2732] [SolidLizard Lending] [Vercel] [216.150.16.1] [191.869872ms] [HSTS,React,Three.js,Vercel,p5.js]
+https://info.solidlizard.finance [200] [] [2342] [SolidLizard Info] [Vercel] [216.150.16.1] [202.268916ms] [Bootstrap,HSTS,Unpkg,Vercel]
+https://perps.solidlizard.finance [200] [] [3320] [Lynx Perpetuals] [] [199.36.158.100] [255.691338ms] [Firebase,HSTS,HTTP/3]
+https://solidlizard.finance [200] [] [7468] [SolidLizard] [Vercel] [216.150.16.193] [249.802855ms] [HSTS,Vercel]
+https://docs.solidly.com [200] [] [20618] [🌞 Welcome to Solidly · Solidly Documentation] [cloudflare] [172.67.221.74] [cloudflare] [455.928303ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3,Lunr.js]
+https://alm.squadswap.com [200] [] [61659] [Automated Liquidity Manager | Build, Manage, Earn] [cloudflare] [104.26.6.235] [cloudflare] [493.701943ms] [C3.js,Cloudflare,Cloudflare Browser Insights,HSTS,Next.js,Node.js,React,Webpack]
+https://memebox.solidly.com [200] [] [3625] [Memebox] [cloudflare] [172.67.221.74] [cloudflare] [509.472683ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://roadmap.solidly.com [200] [] [993] [Solidly Roadmap] [cloudflare] [172.67.221.74] [cloudflare] [468.704407ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://solidly-ui.solidly.com [200] [] [5520] [Solidly] [cloudflare] [172.67.221.74] [cloudflare] [438.999102ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3,Next.js,Node.js,React,Webpack]
+https://solidly.com [200] [] [5520] [Solidly] [cloudflare] [104.21.94.85] [cloudflare] [444.759182ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3,Next.js,Node.js,React,Webpack]
+https://squadswap.com [200] [] [80206] [SquadSwap | Trade, Earn, Boost, and More] [cloudflare] [104.26.6.235] [cloudflare] [450.267239ms] [Cloudflare,Cloudflare Browser Insights,HSTS,Next.js,Node.js,React,Webpack]
+https://www.squadswap.com [200] [] [80206] [SquadSwap | Trade, Earn, Boost, and More] [cloudflare] [104.26.6.235] [cloudflare] [463.259284ms] [Cloudflare,Cloudflare Browser Insights,HSTS,Next.js,Node.js,React,Webpack]
+
+## 301
+http://docs-dev.test2.solidly.com [301] [https://docs-dev.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [32.980063ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://analyticsc.test.solidly.com [301] [https://analyticsc.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [28.421824ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://blogk.test.solidly.com [301] [https://blogk.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [26.008126ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://docs-dev.test.solidly.com [301] [https://docs-dev.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.930436ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://captain.test.solidly.com [301] [https://captain.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [24.176267ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://docs-dev-solidly-com.rc.solidly.com [301] [https://docs-dev-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [29.034511ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://data-processor-solidly-com.rc.solidly.com [301] [https://data-processor-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [33.18442ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://bridgetest.test.solidly.com [301] [https://bridgetest.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.91327ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://admin-agents.test.solidly.com [301] [https://admin-agents.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [24.733254ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://data-processor-test-solidly-com.test.solidly.com [301] [https://data-processor-test-solidly-com.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.463039ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://blog-no-db.test.solidly.com [301] [https://blog-no-db.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.63043ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://dev-solidly-uis.test2.solidly.com [301] [https://dev-solidly-uis.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.616983ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://data-processor.test.solidly.com [301] [https://data-processor.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [27.097459ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://analytics.test2.solidly.com [301] [https://analytics.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [27.760341ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://captain.captain.test1.solidly.com [301] [https://captain.captain.test1.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [31.381039ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://bridgetestg.test.solidly.com [301] [https://bridgetestg.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [29.349986ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://captain.test2.solidly.com [301] [https://captain.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.200918ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://blog.test.solidly.com [301] [https://blog.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.193797ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://docs.rc.solidly.com [301] [https://docs.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [31.709152ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://analytics.test.solidly.com [301] [https://analytics.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [33.693025ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://dev-solidly-ui.test2.solidly.com [301] [https://dev-solidly-ui.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [26.780192ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://captain.test1.solidly.com [301] [https://captain.test1.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [23.68304ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://docs-dev.rc.solidly.com [301] [https://docs-dev.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.709787ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://analyticsg.test2.solidly.com [301] [https://analyticsg.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [24.668547ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://captain.rc.solidly.com [301] [https://captain.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.709703ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://memebox-solidly-com.rc.solidly.com [301] [https://memebox-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [23.597691ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://docs.test.solidly.com [301] [https://docs.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [24.600155ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://memebox.rc.solidly.com [301] [https://memebox.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.99044ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://memebox-ui.test2.solidly.com [301] [https://memebox-ui.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.741132ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://memebox.test2.solidly.com [301] [https://memebox.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.751761ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://memebox.test.solidly.com [301] [https://memebox.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [23.380446ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://postgres-test-solidly-com.test.solidly.com [301] [https://postgres-test-solidly-com.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [28.499477ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://old-migration.test.solidly.com [301] [https://old-migration.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [26.985891ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://roadmap-solidly-com.rc.solidly.com [301] [https://roadmap-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.286867ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://redis.test2.solidly.com [301] [https://redis.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [36.54ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://roadmap.rc.solidly.com [301] [https://roadmap.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [23.414382ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://roadmap.test.solidly.com [301] [https://roadmap.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [24.527921ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://solidly-ui-solidly-com.rc.solidly.com [301] [https://solidly-ui-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.139573ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://solidly-ui.test2.solidly.com [301] [https://solidly-ui.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.060211ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://roadmap.test2.solidly.com [301] [https://roadmap.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [35.354598ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://solidly-ui.test.solidly.com [301] [https://solidly-ui.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [34.251475ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://solidly-ui.rc.solidly.com [301] [https://solidly-ui.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [26.638048ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://ui-dev.captain.test1.solidly.com [301] [https://ui-dev.captain.test1.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [24.783665ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.analytics.test.solidly.com [301] [https://www.analytics.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [26.744519ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.analytics.solidly.com [301] [https://www.analytics.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [29.986532ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.legacy.solidly.com [301] [https://www.legacy.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [16.453262ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.api-mainnet.solidly.com [301] [https://www.api-mainnet.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [19.299355ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.docs.test.solidly.com [301] [https://www.docs.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.828906ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.api-v2.solidly.com [301] [https://www.api-v2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [16.764825ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.data-processor.test.solidly.com [301] [https://www.data-processor.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.597714ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.blog.test.solidly.com [301] [https://www.blog.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [27.026086ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.docs-dev.test.solidly.com [301] [https://www.docs-dev.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [26.139534ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.bridgetest.test.solidly.com [301] [https://www.bridgetest.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [26.770818ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.memebox.solidly.com [301] [https://www.memebox.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [20.416835ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.docs-dev.test2.solidly.com [301] [https://www.docs-dev.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [27.243493ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.docs-dev.rc.solidly.com [301] [https://www.docs-dev.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [23.002367ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.api-arb.solidly.com [301] [https://www.api-arb.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [16.906468ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.data-processor-test-solidly-com.test.solidly.com [301] [https://www.data-processor-test-solidly-com.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.880624ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.docs-dev.solidly.com [301] [https://www.docs-dev.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [23.254541ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.docs-dev-solidly-com.rc.solidly.com [301] [https://www.docs-dev-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [30.411075ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.ethinternal.solidly.com [301] [https://www.ethinternal.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [28.537069ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.captain.test.solidly.com [301] [https://www.captain.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.100037ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.develop.solidly.com [301] [https://www.develop.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [26.753732ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.captain.test2.solidly.com [301] [https://www.captain.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [38.256786ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.rc.solidly.com [301] [https://www.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [16.632035ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.docs.solidly.com [301] [https://www.docs.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [20.304937ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.memebox.test.solidly.com [301] [https://www.memebox.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.048879ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.api-eth.solidly.com [301] [https://www.api-eth.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [25.768321ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.api.solidly.com [301] [https://www.api.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.860274ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.data-processor-solidly-com.rc.solidly.com [301] [https://www.data-processor-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [33.571812ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.captain.rc.solidly.com [301] [https://www.captain.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [39.837638ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.memebox-solidly-com.rc.solidly.com [301] [https://www.memebox-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [23.282624ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.roadmap-solidly-com.rc.solidly.com [301] [https://www.roadmap-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [33.03845ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.roadmap.rc.solidly.com [301] [https://www.roadmap.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [19.025629ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.docs.rc.solidly.com [301] [https://www.docs.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [34.7405ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.old-migration.test.solidly.com [301] [https://www.old-migration.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [30.532533ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.postgres-test-solidly-com.test.solidly.com [301] [https://www.postgres-test-solidly-com.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [27.79579ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.memebox.rc.solidly.com [301] [https://www.memebox.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [28.395927ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://www.solidly.com [301] [https://solidly.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [59.877297ms] [Cloudflare]
+http://www.roadmap.solidly.com [301] [https://www.roadmap.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.467629ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.solidly-ui.test2.solidly.com [301] [https://www.solidly-ui.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [18.760025ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.roadmap.test.solidly.com [301] [https://www.roadmap.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [26.544177ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.solidly-ui-solidly-com.rc.solidly.com [301] [https://www.solidly-ui-solidly-com.rc.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [27.767206ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.roadmap.test2.solidly.com [301] [https://www.roadmap.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [24.144114ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.test2.solidly.com [301] [https://www.test2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [23.509269ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.test.solidly.com [301] [https://www.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [27.255928ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.solidly-ui.solidly.com [301] [https://www.solidly-ui.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [25.430003ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.wildcard.solidly.com [301] [https://www.wildcard.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [104.21.94.85] [cloudflare] [28.829493ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://www.solidly-ui.test.solidly.com [301] [https://www.solidly-ui.test.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [38.682176ms] [Cloudflare,Cloudflare Browser Insights,HTTP/2]
+http://www.v2.solidly.com [301] [https://www.v2.solidly.com/] [534] [301 Moved Permanently] [cloudflare] [172.67.221.74] [cloudflare] [7.047889502s] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+
+## 302
+https://bridge.squadswap.com [302] [https://squadswap.com/bridge] [143] [302 Found] [cloudflare] [172.67.73.12] [cloudflare] [83.26717ms] [Cloudflare,HSTS]
+https://posman.squadswap.com [302] [https://alm.squadswap.com] [504] [302 Found] [cloudflare] [104.26.7.235] [cloudflare] [78.990006ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://coolify.solidly.com [302] [https://coolify.solidly.com/login] [745] [Redirecting to https://coolify.solidly.com/login] [cloudflare] [104.21.94.85] [cloudflare] [533.825458ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+
+## 307
+https://www.info.solidlizard.finance [307] [https://info.solidlizard.finance/] [15] [Vercel] [216.150.16.129] [346.86152ms] [HSTS,Vercel]
+
+## 308
+https://www.solidlizard.finance [308] [https://solidlizard.finance/] [15] [Vercel] [216.150.16.129] [103.417846ms] [HSTS,Vercel]
+
+## 401
+
+## 403
+https://cdn.squadswap.com [403] [] [246] [cloudflare] [104.26.7.235] [cloudflare] [231.188615ms] [Amazon Web Services,Cloudflare,Cloudflare Bot Management,HSTS]
+https://optimizer-cdn.squadswap.com [403] [] [9] [cloudflare] [104.26.7.235] [cloudflare] [1.244553141s] [Cloudflare,HSTS]
+
+## 404
+https://app.solidlizard.finance [404] [] [107] [Vercel] [216.150.1.193] [108.849718ms] [HSTS,Vercel]
+https://mail.solidlizard.finance [404] [] [107] [Vercel] [216.150.1.129] [102.072543ms] [HSTS,Vercel]
+https://farms-api.test.squadswap.com [404] [] [34] [cloudflare] [104.26.6.235] [cloudflare] [109.679295ms] [Cloudflare,HSTS]
+https://farms-api.squadswap.com [404] [] [34] [cloudflare] [104.26.7.235] [cloudflare] [142.714801ms] [Cloudflare,HSTS]
+https://routing-api-v2.squadswap.com [404] [] [34] [cloudflare] [172.67.73.12] [cloudflare] [167.898948ms] [Cloudflare,HSTS]
+https://routing-api-dev-v2.squadswap.com [404] [] [34] [cloudflare] [172.67.73.12] [cloudflare] [214.844563ms] [Cloudflare,HSTS]
+https://wildcard.solidlizard.finance [404] [] [107] [Vercel] [216.150.1.193] [111.768171ms] [HSTS,Vercel]
+https://openapi.squadswap.com [404] [] [1621] [404 Not Found] [cloudflare] [172.67.73.12] [cloudflare] [370.20832ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://www.wildcard.solidlizard.finance [404] [] [107] [Vercel] [216.150.16.1] [332.38155ms] [HSTS,Vercel]
+
+## 500
+
+## 502
+
+## 503
+https://captain.solidly.com [503] [] [20] [] [187.127.79.252] [315.506981ms] [HTTP/3]
+

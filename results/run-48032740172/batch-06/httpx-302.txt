@@ -1,0 +1,3 @@
+https://bridge.squadswap.com [302] [https://squadswap.com/bridge] [143] [302 Found] [cloudflare] [172.67.73.12] [cloudflare] [83.26717ms] [Cloudflare,HSTS]
+https://posman.squadswap.com [302] [https://alm.squadswap.com] [504] [302 Found] [cloudflare] [104.26.7.235] [cloudflare] [78.990006ms] [Cloudflare,Cloudflare Browser Insights,HSTS]
+https://coolify.solidly.com [302] [https://coolify.solidly.com/login] [745] [Redirecting to https://coolify.solidly.com/login] [cloudflare] [104.21.94.85] [cloudflare] [533.825458ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]

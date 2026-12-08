@@ -1,0 +1,2 @@
+https://cdn.squadswap.com [403] [] [246] [cloudflare] [104.26.7.235] [cloudflare] [231.188615ms] [Amazon Web Services,Cloudflare,Cloudflare Bot Management,HSTS]
+https://optimizer-cdn.squadswap.com [403] [] [9] [cloudflare] [104.26.7.235] [cloudflare] [1.244553141s] [Cloudflare,HSTS]
