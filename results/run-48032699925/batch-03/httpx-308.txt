@@ -1,0 +1,4 @@
+https://www.nordstern.finance [308] [https://nordstern.finance/] [62] [Framer/4ef7f18] [31.43.160.6] [121.501574ms] [Framer Sites,HSTS,HTTP/3,React]
+https://route.fun [308] [https://www.route.fun/] [15] [Vercel] [216.150.1.1] [152.933319ms] [HSTS,Vercel]
+https://docs.nordstern.finance [308] [/introduction] [7836] [Nordstern — DEX Aggregator API] [Vercel] [216.150.1.193] [354.531084ms] [HSTS,Vercel]
+https://docs.route.fun [308] [/overview/what-is-route] [0] [cloudflare] [172.66.3.9] [cloudflare] [416.01844ms] [Cloudflare,HSTS,HTTP/3,Vercel]
