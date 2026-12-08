@@ -1,0 +1,1 @@
+https://app.cronaswap.org [308] [/en/swap] [8] [cloudflare] [104.21.36.83] [cloudflare] [421.975372ms] [Cloudflare,HTTP/3]
