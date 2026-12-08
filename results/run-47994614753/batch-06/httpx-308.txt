@@ -1,0 +1,3 @@
+https://beta.spectra.finance [308] [https://app.spectra.finance/] [15] [Vercel] [66.33.60.34] [275.098218ms] [HSTS,Vercel]
+https://old.spectra.finance [308] [https://app.spectra.finance/] [15] [Vercel] [66.33.60.66] [157.453865ms] [HSTS,Vercel]
+https://spectra.finance [308] [https://www.spectra.finance/] [15] [Vercel] [76.76.21.21] [133.776445ms] [HSTS,Vercel]
