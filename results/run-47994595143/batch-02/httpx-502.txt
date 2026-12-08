@@ -1,0 +1,2 @@
+https://sg-td.stage.insilicoterminal.com [502] [] [524] [502 Bad Gateway] [awselb/2.0] [56.10.203.129] [833.320326ms] [Amazon ELB,Amazon Web Services]
+https://td-temp.insilicoterminal.com [502] [] [166] [502 Bad Gateway] [nginx/1.24.0 (Ubuntu)] [140.82.33.144] [387.829857ms] [Nginx:1.24.0,Ubuntu]

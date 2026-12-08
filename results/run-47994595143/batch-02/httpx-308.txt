@@ -1,0 +1,2 @@
+https://www.hypertg.com [308] [https://hypertg.com/] [547] [308 Permanent Redirect] [cloudflare] [172.67.195.244] [cloudflare] [911.994892ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+http://hl-v2-jp.td.d.insilicoterminal.com [308] [https://hl-v2-jp.td.d.insilicoterminal.com] [164] [308 Permanent Redirect] [] [63.180.145.221] [247.240448ms]

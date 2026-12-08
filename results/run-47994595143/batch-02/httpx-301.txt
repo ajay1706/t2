@@ -1,0 +1,6 @@
+https://updates.jumper.xyz [301] [https://jumper.xyz/] [167] [301 Moved Permanently] [cloudflare] [172.66.40.136] [cloudflare] [110.82399ms] [Cloudflare,HSTS]
+http://api.hl.d.insilicoterminal.com [301] [https://api.hl.d.insilicoterminal.com/] [167] [301 Moved Permanently] [CloudFront] [99.84.203.112] [cloudfront] [36.811428ms] [Amazon CloudFront,Amazon Web Services]
+http://beta.insilicoterminal.com [301] [https://beta.insilicoterminal.com:443/] [134] [301 Moved Permanently] [awselb/2.0] [3.121.182.51] [240.606288ms] [Amazon ELB,Amazon Web Services]
+http://insilicoterminal.com [301] [https://insilicoterminal.com:443/] [134] [301 Moved Permanently] [awselb/2.0] [3.121.182.51] [243.190102ms] [Amazon ELB,Amazon Web Services]
+http://mx-appk.insilicoterminal.com [301] [https://mx-appk.insilicoterminal.com:443/] [134] [301 Moved Permanently] [awselb/2.0] [3.121.182.51] [246.071576ms] [Amazon ELB,Amazon Web Services]
+https://www.jumper.xyz [301] [https://jumper.xyz/] [167] [301 Moved Permanently] [cloudflare] [172.66.43.120] [cloudflare] [7.067813278s] [Cloudflare,HSTS]
