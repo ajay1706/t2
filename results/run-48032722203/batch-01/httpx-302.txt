@@ -1,0 +1,1 @@
+http://autodiscover.defibox.io [302] [https://autodiscover-service.mail.us-east-1.awsapps.com:443/] [110] [302 Found] [awselb/2.0] [54.88.170.166] [134.600932ms] [Amazon ELB,Amazon Web Services]
