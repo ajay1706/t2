@@ -1,0 +1,3 @@
+https://v2-app.pulsex.com [301] [https://app.pulsex.com/] [15] [Vercel] [66.33.60.194] [241.150292ms] [HSTS,Vercel]
+https://v1-app.pulsex.com [301] [https://app.pulsex.com/] [15] [Vercel] [76.76.21.123] [311.157627ms] [HSTS,Vercel]
+http://autodiscover.obsidian.finance [301] [https://autodiscover.obsidian.finance/] [0] [Microsoft-HTTPAPI/2.0] [52.96.103.24] [2.850706ms] [Microsoft HTTPAPI:2.0]
