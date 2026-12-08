@@ -1,0 +1,1 @@
+https://api.hegic.co [502] [] [575] [502 Bad Gateway] [nginx/1.14.2] [63.250.34.185] [474.343025ms] [Nginx:1.14.2]
