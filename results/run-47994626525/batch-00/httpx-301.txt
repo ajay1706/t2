@@ -1,0 +1,3 @@
+https://www.deri.io [301] [https://deri.io/] [523] [301 Moved Permanently] [cloudflare] [172.66.43.63] [cloudflare] [199.283048ms] [Cloudflare,Cloudflare Browser Insights,Fastly,GitHub Pages,HTTP/3,Varnish]
+https://www.bebop.xyz [301] [https://bebop.xyz/] [166] [301 Moved Permanently] [cloudflare] [198.202.211.1] [360.225367ms] [Cloudflare,HSTS,HTTP/3]
+http://api-test.bebop.xyz [301] [https://api-test.bebop.xyz/] [167] [301 Moved Permanently] [cloudflare] [104.20.45.219] [cloudflare] [48.995096ms] [Cloudflare]
