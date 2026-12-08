@@ -1,0 +1,6 @@
+https://academy.gammaswap.com [403] [] [17] [cloudflare] [104.18.40.47] [cloudflare] [106.594787ms] [Cloudflare,HTTP/3]
+https://cdn.exponent.finance [403] [] [111] [AmazonS3] [143.204.1.89] [cloudfront] [361.354272ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
+https://external-api-tmp.gammaswap.com [403] [] [9] [awselb/2.0] [54.64.63.208] [398.088674ms] [Amazon ELB,Amazon Web Services]
+https://exchange-api-tmp.gammaswap.com [403] [] [9] [cloudflare] [104.21.69.201] [cloudflare] [448.806382ms] [Cloudflare,HTTP/3]
+https://squads-rpc.exponent.finance [403] [] [4919] [Attention Required! | Cloudflare] [cloudflare] [172.67.144.46] [cloudflare] [72.750778ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://oracle-api-tmp.gammaswap.com [403] [] [9] [cloudflare] [104.21.69.201] [cloudflare] [368.221268ms] [Cloudflare,HTTP/3]

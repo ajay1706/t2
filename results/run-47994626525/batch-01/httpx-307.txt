@@ -1,0 +1,4 @@
+https://app.exponent.finance [307] [/en] [15] [Vercel] [216.150.16.1] [129.660297ms] [HSTS,Vercel]
+https://auto-tranching.exponent.finance [307] [/en] [15] [Vercel] [216.150.16.193] [327.324307ms] [HSTS,Vercel]
+https://staging.exponent.finance [307] [/en] [15] [Vercel] [216.150.1.193] [158.274864ms] [HSTS,Vercel]
+https://v2-launch.exponent.finance [307] [/en] [15] [Vercel] [216.150.1.129] [136.166874ms] [HSTS,Vercel]

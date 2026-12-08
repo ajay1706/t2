@@ -1,0 +1,2 @@
+https://rpc.gammaswap.com [302] [/login] [0] [nginx/1.24.0 (Ubuntu)] [143.198.8.45] [272.123631ms] [Nginx:1.24.0,Ubuntu]
+https://staging-legacy.gammaswap.com [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fstaging-legacy.gammaswap.com%2F&nonce=34d14ecdbb134d4f8096b558257b2dddaeb940cba9536d7058871b9a4857c016] [263] [Vercel] [216.150.1.1] [288.79244ms] [HSTS,Vercel]
