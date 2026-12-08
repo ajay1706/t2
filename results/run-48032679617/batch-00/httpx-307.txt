@@ -1,0 +1,5 @@
+https://www.agent.akka.finance [307] [https://agent.akka.finance/] [15] [Vercel] [216.150.1.193] [396.797252ms] [HSTS,Vercel]
+https://www.app2.akka.finance [307] [https://app2.akka.finance/] [15] [Vercel] [66.33.60.34] [402.824671ms] [HSTS,Vercel]
+https://www.legacy.akka.finance [307] [https://legacy.akka.finance/] [15] [Vercel] [216.150.16.193] [188.665552ms] [HSTS,Vercel]
+https://agent.akka.finance [307] [/swap] [14792] [Akka Finance - Execution Infrastructure for DeFi Liquidity] [Vercel] [216.150.16.1] [1.939757402s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://www.app.akka.finance [307] [/swap] [14792] [Akka Finance - Execution Infrastructure for DeFi Liquidity] [Vercel] [216.150.16.193] [1.877384575s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
