@@ -1,0 +1,6 @@
+https://autodiscover.allox.ai [301] [https://autodiscover.allox.ai/] [0] [cloudflare] [104.26.3.16] [cloudflare] [152.071545ms] [Cloudflare]
+https://allox.ai [301] [http://www.allox.ai/] [663] [301 Moved Permanently] [cloudflare] [104.26.3.16] [cloudflare] [540.165313ms] [Cloudflare,Cloudflare Browser Insights]
+https://blog.bim.finance [301] [https://www.blog.bim.finance/] [0] [] [46.105.204.30] [2.195247449s] [PHP:8.4]
+https://www.v3.exchange.bim.finance [301] [https://v3.exchange.bim.finance/] [240] [301 Moved Permanently] [] [46.105.204.30] [469.199722ms] [HSTS]
+https://www.es.blog.bim.finance [301] [https://es.blog.bim.finance/] [0] [] [46.105.204.30] [1.71351594s] [PHP:8.4]
+http://api2.allox.ai [301] [https://api2.allox.ai/] [528] [301 Moved Permanently] [cloudflare] [104.26.2.16] [cloudflare] [27.392653ms] [Cloudflare,Cloudflare Browser Insights]

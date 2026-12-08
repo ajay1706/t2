@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec  8 09:46:59 UTC 2026
+[+] Run ID: 48032699925
+[+] Batch name: batch-01
+[+] Batch targets:
+dirol.io
+fly.trade
+hyperflow.fun
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec  8 09:48:31 UTC 2026
+[+] HTTPX input count: 82
+[+] Running httpx...
+[+] httpx completed: Tue Dec  8 09:48:52 UTC 2026
+[+] httpx line count: 39
+[+] Batch completed: Tue Dec  8 09:48:52 UTC 2026

@@ -1,0 +1,4 @@
+https://coolify.bim.finance [302] [https://coolify.bim.finance/login] [378] [Redirecting to https://coolify.bim.finance/login] [nginx] [138.199.216.159] [926.081753ms] [HTTP/3,Nginx]
+https://grafana.barterswap.xyz [302] [/login] [29] [cloudflare] [104.26.1.236] [cloudflare] [554.824332ms] [Cloudflare]
+https://v3.exchange.bim.finance [302] [https://v3.exchange.bim.finance/en] [218] [302 Found] [] [46.105.204.30] [744.821248ms] [HSTS]
+https://www.exchange.bim.finance [302] [https://exchange.bim.finance/] [5] [] [138.199.216.159] [1.053735848s] [HTTP/3]
