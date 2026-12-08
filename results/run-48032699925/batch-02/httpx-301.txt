@@ -1,0 +1,5 @@
+https://app.icecreamswap.com [301] [https://icecreamswap.com/swap] [167] [301 Moved Permanently] [cloudflare] [172.67.73.220] [cloudflare] [65.220818ms] [Cloudflare]
+https://bridge.icecreamswap.com [301] [https://icecreamswap.com/bridge] [167] [301 Moved Permanently] [cloudflare] [172.67.73.220] [cloudflare] [65.939ms] [Cloudflare]
+https://info.icecreamswap.com [301] [https://icecreamswap.com/info] [167] [301 Moved Permanently] [cloudflare] [104.26.5.218] [cloudflare] [96.953394ms] [Cloudflare]
+https://www.icecreamswap.com [301] [https://icecreamswap.com/] [167] [301 Moved Permanently] [cloudflare] [172.67.73.220] [cloudflare] [58.499054ms] [Cloudflare]
+https://www.leodex.io [301] [https://leodex.io/] [167] [301 Moved Permanently] [cloudflare] [104.21.18.117] [cloudflare] [60.959781ms] [Cloudflare]

@@ -1,0 +1,1 @@
+https://quai.icecreamswap.com [308] [/swap] [15] [cloudflare] [104.26.5.218] [cloudflare] [224.947084ms] [Cloudflare,HSTS,Vercel]
