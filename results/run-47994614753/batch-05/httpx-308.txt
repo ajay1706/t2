@@ -1,0 +1,1 @@
+https://rates.exchange [308] [https://www.rates.exchange/] [15] [cloudflare] [104.18.4.95] [cloudflare] [654.887158ms] [Cloudflare,HSTS,Vercel]
