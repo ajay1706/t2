@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec  8 05:33:55 UTC 2026
+[+] Run ID: 47994595143
+[+] Batch name: batch-05
+[+] Batch targets:
+paragon.trade
+perpex.co
+pump.fun
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec  8 05:36:50 UTC 2026
+[+] HTTPX input count: 401
+[+] Running httpx...
+[+] httpx completed: Tue Dec  8 05:37:37 UTC 2026
+[+] httpx line count: 176
+[+] Batch completed: Tue Dec  8 05:37:37 UTC 2026
