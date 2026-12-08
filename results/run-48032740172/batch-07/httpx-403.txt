@@ -1,0 +1,1 @@
+https://resources.supernova.xyz [403] [] [111] [AmazonS3] [3.165.160.32] [cloudfront] [348.578566ms] [Amazon CloudFront,Amazon S3,Amazon Web Services]
