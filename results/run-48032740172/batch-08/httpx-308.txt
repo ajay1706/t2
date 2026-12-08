@@ -1,0 +1,7 @@
+https://app.topazdex.com [308] [https://www.topazdex.com/] [15] [Vercel] [216.150.1.1] [175.008996ms] [HSTS,Vercel]
+https://topazdex.com [308] [https://www.topazdex.com/] [15] [Vercel] [216.150.1.1] [237.82347ms] [HSTS,Vercel]
+https://rm.topazdex.com [308] [https://flow.topazdex.com/] [15] [Vercel] [216.150.1.193] [274.14677ms] [HSTS,Vercel]
+https://portal.topazdex.com [308] [https://id.topazdex.com/] [15] [Vercel] [216.150.1.1] [361.856341ms] [HSTS,Vercel]
+http://media.voip.topazdex.com [308] [https://media.voip.topazdex.com/] [0] [Caddy] [51.222.133.125] [89.3344ms] [Caddy]
+http://files.voip.topazdex.com [308] [https://files.voip.topazdex.com/] [0] [Caddy] [51.222.133.125] [84.806414ms] [Caddy]
+http://voip.topazdex.com [308] [https://voip.topazdex.com/] [0] [Caddy] [51.222.133.125] [61.192322ms] [Caddy]

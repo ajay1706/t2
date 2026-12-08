@@ -1,0 +1,4 @@
+https://a2.topazdex.com [307] [https://www.topazdex.com/] [15] [Vercel] [216.150.1.193] [157.869392ms] [HSTS,Vercel]
+https://ai.topazdex.com [307] [/chat] [39356] [Topaz AI Wallet — Beta] [Vercel] [216.150.1.193] [260.323862ms] [HSTS,Vercel]
+https://staff.topazdex.com [307] [/signin] [8124] [Topaz Staff Portal] [Vercel] [216.150.1.1] [280.069031ms] [HSTS,Vercel]
+https://beta1.topazdex.com [307] [/chat] [39356] [Topaz AI Wallet — Beta] [Vercel] [216.150.1.193] [393.904309ms] [HSTS,Vercel]
