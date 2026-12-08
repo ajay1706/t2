@@ -1,0 +1,6 @@
+https://flipstarter.cauldron.quest [301] [https://archive.is/rJrHb] [162] [301 Moved Permanently] [nginx] [207.148.29.66] [139.162559ms] [Nginx]
+https://redeem.cauldron.quest [301] [https://archive.is/rJrHb] [162] [301 Moved Permanently] [nginx] [207.148.29.66] [62.508995ms] [Nginx]
+https://indexer2.cauldron.quest [301] [https://indexer.riften.net] [61] [] [89.106.200.1] [368.391262ms]
+https://status.biatec.io [301] [https://status.biatec.io/status/biatec] [162] [301 Moved Permanently] [] [188.34.137.167] [313.329723ms] [HSTS]
+https://www.archer.exchange [301] [https://archer.exchange/] [167] [301 Moved Permanently] [cloudflare] [104.18.9.122] [cloudflare] [271.589071ms] [Cloudflare,HSTS,HTTP/3]
+https://indexer3.cauldron.quest [301] [https://indexer.riften.net] [61] [] [89.106.200.1] [859.282366ms]
