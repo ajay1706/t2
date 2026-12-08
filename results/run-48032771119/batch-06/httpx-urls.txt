@@ -1,0 +1,12 @@
+http://api.wagmi.com
+https://analytics.wagmi.com
+https://app.wagmi.com
+https://botpanel.wagmi.com
+https://bridge.wagmi.com
+https://docs.wagmi.com
+https://docs.winnieswap.com
+https://sub.winnieswap.com
+https://wagmi.com
+https://winnieswap.com
+https://www.wagmi.com
+https://www.winnieswap.com
