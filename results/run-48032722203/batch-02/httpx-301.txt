@@ -1,0 +1,4 @@
+https://heliswap.io [301] [https://app.heliswap.io/] [167] [301 Moved Permanently] [cloudflare] [104.21.61.87] [cloudflare] [58.490109ms] [Cloudflare]
+https://alpha.deriverse.io [301] [https://devnet.deriverse.io/] [167] [301 Moved Permanently] [cloudflare] [172.67.73.177] [cloudflare] [107.299009ms] [Cloudflare]
+https://test.alpha.deriverse.io [301] [https://test.devnet.deriverse.io/] [167] [301 Moved Permanently] [cloudflare] [104.26.0.62] [cloudflare] [42.474563ms] [Cloudflare]
+https://www.heliswap.io [301] [https://app.heliswap.io/] [167] [301 Moved Permanently] [cloudflare] [172.67.207.249] [cloudflare] [37.318623ms] [Cloudflare,Cloudflare Bot Management,HTTP/3]
