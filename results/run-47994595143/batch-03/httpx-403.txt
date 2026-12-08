@@ -1,0 +1,4 @@
+https://cdn.legend.trade [403] [] [111] [AmazonS3] [143.204.204.40] [cloudfront] [446.964855ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://media-dev.legend.trade [403] [] [111] [AmazonS3] [18.160.181.106] [cloudfront] [479.955394ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://media-staging.legend.trade [403] [] [111] [AmazonS3] [99.84.203.96] [cloudfront] [517.486424ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]
+https://media.legend.trade [403] [] [111] [AmazonS3] [18.64.183.64] [cloudfront] [545.570589ms] [Amazon CloudFront,Amazon S3,Amazon Web Services,HTTP/3]

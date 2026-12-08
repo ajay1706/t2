@@ -1,0 +1,1 @@
+https://dev-app.legend.trade [302] [https://vercel.com/sso-api?url=https%3A%2F%2Fdev-app.legend.trade%2F&nonce=053a86aa1d1efd719238ebd6d37668d042078b4bbcfe2f7b02879e2b0c822cec] [263] [Vercel] [216.150.1.1] [366.427968ms] [HSTS,Vercel]
