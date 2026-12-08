@@ -1,0 +1,7 @@
+https://messenger.moca.app [302] [/_matrix/static] [575] [cloudflare] [104.21.90.76] [cloudflare] [55.689872ms] [Cloudflare,Cloudflare Browser Insights,HTTP/3]
+https://aurora-augustin.mybuho.de [302] [/api/] [197] [Redirecting...] [nginx/1.22.1] [194.59.205.188] [515.328851ms] [Nginx:1.22.1]
+https://aurora.mybuho.de [302] [/api/] [197] [Redirecting...] [nginx/1.22.1] [194.59.205.188] [515.539978ms] [Nginx:1.22.1]
+https://status.moca.app [302] [/dashboard] [32] [cloudflare] [172.67.153.205] [cloudflare] [65.976235ms] [Cloudflare,HTTP/3]
+https://aurora-nibitor21.mybuho.de [302] [/api/] [197] [Redirecting...] [nginx/1.22.1] [194.59.205.188] [681.532214ms] [Nginx:1.22.1]
+https://mybuho.de [302] [https://home.mybuho.de/] [0] [] [152.53.103.78] [611.633131ms] [HSTS,HTTP/3]
+https://test-aurora.mybuho.de [302] [/api/] [197] [Redirecting...] [nginx/1.22.1] [194.59.205.188] [593.101878ms] [Nginx:1.22.1]

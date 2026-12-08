@@ -1,0 +1,14 @@
+[+] Batch started: Tue Dec  8 05:31:00 UTC 2026
+[+] Run ID: 47994638496
+[+] Batch name: batch-03
+[+] Batch targets:
+layerzwallet.com
+moca.app
+mybuho.de
+[+] Running subfinder...
+[+] Subfinder completed: Tue Dec  8 05:33:30 UTC 2026
+[+] HTTPX input count: 157
+[+] Running httpx...
+[+] httpx completed: Tue Dec  8 05:33:52 UTC 2026
+[+] httpx line count: 72
+[+] Batch completed: Tue Dec  8 05:33:52 UTC 2026
