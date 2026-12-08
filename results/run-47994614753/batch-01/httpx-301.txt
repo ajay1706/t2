@@ -1,0 +1,1 @@
+https://www.gammaswap.com [301] [https://gammaswap.com/] [15] [Vercel] [216.150.16.1] [61.678917ms] [HSTS,Vercel]
