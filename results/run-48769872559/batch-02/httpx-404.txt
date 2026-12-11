@@ -1,0 +1,7 @@
+https://dev.link.fuze.finance [404] [] [11574] [Fuze] [Vercel] [64.239.123.193] [454.36424ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://link.fuze.finance [404] [] [11574] [Fuze] [Vercel] [64.239.123.65] [423.885034ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://resources.fuze.finance [404] [] [9] [cloudflare] [104.20.20.138] [cloudflare] [73.786022ms] [Cloudflare,HTTP/3]
+https://preprod-api.fuze.finance [404] [] [500] [Error] [cloudflare] [172.66.159.103] [cloudflare] [477.190055ms] [Cloudflare,Cloudflare Browser Insights,HSTS,HTTP/3]
+https://preprod-adcb.api.fuze.finance [404] [] [139] [Error] [] [15.236.47.37] [525.451634ms] [HSTS]
+https://preprod.link.fuze.finance [404] [] [11574] [Fuze] [Vercel] [64.239.123.65] [1.342989139s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
+https://staging.link.fuze.finance [404] [] [20868] [Fuze PG Client] [Vercel] [64.239.123.1] [1.856484389s] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
