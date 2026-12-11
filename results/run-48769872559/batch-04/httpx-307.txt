@@ -1,0 +1,1 @@
+https://app.looputo.xyz [307] [/markets] [54476] [Looputo] [Vercel] [216.150.16.193] [305.382688ms] [HSTS,Next.js,Node.js,React,Vercel,Webpack]
