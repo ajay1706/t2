@@ -1,0 +1,6 @@
+https://bwisedevrep.veon.com [301] [https://bwisedevrep.veon.com:8443/] [195] [301 Moved Permanently] [Microsoft-Azure-Application-Gateway/v2] [51.105.172.151] [464.311704ms]
+https://downloadpulse.veon.com [301] [https://apps.apple.com/us/app/veon-pulse/id6746262125] [195] [301 Moved Permanently] [Microsoft-Azure-Application-Gateway/v2] [51.144.187.152] [499.839988ms]
+https://bwiserep.veon.com [301] [https://bwiserep.veon.com:8443/] [195] [301 Moved Permanently] [Microsoft-Azure-Application-Gateway/v2] [51.144.187.152] [504.971054ms]
+https://ess.veon.com [301] [https://fa-eyhz-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome] [195] [301 Moved Permanently] [Microsoft-Azure-Application-Gateway/v2] [51.144.187.152] [465.399342ms]
+https://grc.veon.com [301] [https://bwise.veon.com/] [195] [301 Moved Permanently] [Microsoft-Azure-Application-Gateway/v2] [51.144.187.152] [493.994528ms]
+https://veon.com [301] [https://www.veon.com/] [195] [301 Moved Permanently] [Microsoft-Azure-Application-Gateway/v2] [98.71.233.217] [474.647528ms]

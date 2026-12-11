@@ -1,0 +1,2 @@
+https://bwisedev.veon.com [502] [] [585] [502 Bad Gateway] [Microsoft-Azure-Application-Gateway/v2] [51.105.172.151] [464.813471ms]
+https://bwise.veon.com [502] [] [183] [502 Bad Gateway] [Microsoft-Azure-Application-Gateway/v2] [51.144.187.152] [493.739207ms]

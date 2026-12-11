@@ -1,0 +1,6 @@
+https://intranet-prod.veon.com [302] [https://intranet.veon.com/] [0] [] [150.171.109.146] [78.857101ms] [Azure,Azure Front Door]
+https://intranet.veon.com [302] [https://intranet.veon.com/login?loginProvider=mmssaml&logintype=login&redirect_url=https%3A%2F%2Fintranet.veon.com%2F&cHash=a2ff044ceed073a28c6fee8b6d0054a9] [0] [] [150.171.109.152] [910.742415ms] [Azure,Azure Front Door]
+https://www-prod.veon.com [302] [https://www.veon.com/] [0] [] [150.171.109.153] [85.794342ms] [Azure,Azure Front Door]
+https://vspcoll.veon.com [302] [https://dataexplorer.azure.com?cluster=vspcoll.veon.com&workspace=empty] [0] [Kestrel] [51.124.0.74] [449.891902ms] [Azure,HSTS,Kestrel,Microsoft ASP.NET]
+https://vsp.veon.com [302] [https://dataexplorer.azure.com?cluster=vsp.veon.com&workspace=empty] [0] [Kestrel] [51.124.0.74] [466.60838ms] [Azure,HSTS,Kestrel,Microsoft ASP.NET]
+https://vspreporting.veon.com [302] [https://dataexplorer.azure.com?cluster=vspreporting.veon.com&workspace=empty] [0] [Kestrel] [51.124.0.74] [469.163857ms] [Azure,HSTS,Kestrel,Microsoft ASP.NET]

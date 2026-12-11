@@ -1,0 +1,1 @@
+https://sccmvhqcmg.veon.com [500] [] [0] [Microsoft-IIS/10.0] [20.71.65.89] [473.29226ms] [HSTS,IIS:10.0,Windows Server]

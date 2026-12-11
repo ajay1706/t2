@@ -1,0 +1,3 @@
+https://intranet-test.veon.com [403] [] [1484] [Service unavailable] [] [150.171.109.152] [84.194814ms] [Azure,Azure Front Door]
+https://www-test.veon.com [403] [] [1484] [Service unavailable] [] [150.171.109.152] [34.88297ms] [Azure,Azure Front Door]
+https://vica.veon.com [403] [] [1148] [Web App - Unavailable] [] [23.97.162.202] [505.906334ms]
