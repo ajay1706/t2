@@ -1,0 +1,3 @@
+https://eservices.adx.ae [302] [/EservicesMainPage.aspx?ReturnUrl=%2f] [515] [Object moved] [cloudflare] [104.18.28.127] [cloudflare] [1.412768481s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
+https://sso.adx.ae [302] [https://sso.adx.ae/auth/XUI/?realm=/Customers#/] [0] [cloudflare] [104.18.29.127] [cloudflare] [780.145821ms] [Cloudflare,Cloudflare Bot Management,HSTS,Java]
+https://share.adx.ae [302] [/login] [467] [302 Redirected] [cloudflare] [104.18.28.127] [cloudflare] [1.594513307s] [Cloudflare,Cloudflare Bot Management,Cloudflare Browser Insights,HSTS]
