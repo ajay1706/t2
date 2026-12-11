@@ -1,0 +1,1 @@
+https://points.canborsa.com [308] [/app] [15] [Vercel] [216.150.16.129] [141.537365ms] [HSTS,Vercel]
