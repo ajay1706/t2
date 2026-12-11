@@ -1,0 +1,2 @@
+https://www.simpleholdings.live [308] [https://simpletechholdings.com/] [15] [Vercel] [216.150.16.1] [203.117965ms] [HSTS,Vercel]
+https://simpleholdings.live [308] [https://simpletechholdings.com/] [15] [Vercel] [216.150.16.1] [240.893478ms] [HSTS,Vercel]

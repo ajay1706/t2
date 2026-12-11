@@ -1,0 +1,8 @@
+api.rambo.markets
+dex.qubyt.fun
+qubyt.fun
+rambo.markets
+simpleholdings.live
+swap.qubyt.fun
+www.qubyt.fun
+www.simpleholdings.live
