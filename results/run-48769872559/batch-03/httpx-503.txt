@@ -1,0 +1,6 @@
+https://api.billing.hellominds.ai [503] [] [564] [503 Service Temporarily Unavailable] [awselb/2.0] [13.193.15.246] [635.652503ms] [Amazon ELB,Amazon Web Services]
+https://api.indexer.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [54.168.168.228] [636.6304ms] [Amazon ELB,Amazon Web Services]
+https://api.credits.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [52.192.238.10] [645.034024ms] [Amazon ELB,Amazon Web Services]
+https://sff-coffee.hellominds.ai [503] [] [99] [Vercel] [216.150.1.193] [171.348081ms] [HSTS,Vercel]
+https://message-api.staging.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [52.78.242.196] [734.430119ms] [Amazon ELB,Amazon Web Services]
+https://onboarding-api.hellominds.ai [503] [] [162] [503 Service Temporarily Unavailable] [awselb/2.0] [18.176.131.169] [687.084983ms] [Amazon ELB,Amazon Web Services]
