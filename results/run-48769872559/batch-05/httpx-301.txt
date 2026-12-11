@@ -1,0 +1,1 @@
+https://www.qivalis.eu [301] [https://qivalis.eu/] [0] [webserver] [18.160.102.2] [cloudfront] [154.639303ms] [Amazon CloudFront,Amazon Web Services,HSTS]
