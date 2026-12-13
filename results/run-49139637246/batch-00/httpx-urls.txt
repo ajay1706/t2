@@ -1,0 +1,5 @@
+https://api.tiny.xyz
+https://app.tiny.xyz
+https://demo.tiny.xyz
+https://docs.tiny.xyz
+https://tiny.xyz
